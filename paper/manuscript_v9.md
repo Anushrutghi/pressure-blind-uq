@@ -676,7 +676,7 @@ This work was carried out with extensive assistance from an AI coding and writin
 
 # Data and code availability
 
-The Alexandria high-pressure benchmark (CC-BY-4.0), WBM-MatPES, MPtrj and OMat24 are public. The project repository contains:
+The Alexandria high-pressure benchmark (CC-BY-4.0), WBM-MatPES, MPtrj and OMat24 are public. The project repository (https://github.com/Anushrutghi/pressure-blind-uq) contains:
 - all code;
 - the frozen protocol documents, with the commit and time of each original git tag (`protocol-v6`, `baseline-freeze`, `protocol-v7-E004`, `protocol-E007`, `protocol-E011`) listed in `PROVENANCE.md`; the full original history containing these tags is archived as a git bundle;
 - the experiment registry;
@@ -685,7 +685,6 @@ The Alexandria high-pressure benchmark (CC-BY-4.0), WBM-MatPES, MPtrj and OMat24
 - checkpoint identifiers and dependency versions;
 - a reproduction guide.
 
-The repository has not yet been made public; the link will be added to the next version of this preprint.
 
 # Appendix A. Protocol deviations and post-hoc changes
 

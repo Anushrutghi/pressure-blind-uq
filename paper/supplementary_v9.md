@@ -467,7 +467,7 @@ The protocol listed in advance what such a pattern would mean: shared bias limit
 - **Failed runs.** All 64,085 benchmark structures and all 18,980 WBM-MatPES structures were evaluated without failed predictions; no structure was excluded.
 - **Repository contents.** Code (`pbu/`), protocols and tags, `freeze.json`, the run registry (`registry/runs.jsonl`, one line per run with code version, checkpoint, split hash and hardware), the experiment registry, per-structure predictions and scores (`results/stage2/*.parquet`, `research/results/wbm/`), result files, figure and manuscript scripts, dependency locks (`research/requirements_lock_*.txt`) and `REPRODUCE.md` with the command for every table and figure.
 - **Tests.** 23 unit tests (`tests/`) cover stress units and sign conventions, enthalpy–energy conversion, δ and its fallback, AUROC and Holm correction, conformal quantiles (structure, weighted and group level), the shared-error metrics and simulation, the error decomposition, and the code locks that keep the test split closed until baselines are frozen.
-- **Availability.** The repository has not yet been made public; the link will be added to the next version.
+- **Availability.** https://github.com/Anushrutghi/pressure-blind-uq
 
 
 # S12. Information content and incremental value (exploratory)
