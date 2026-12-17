@@ -2,7 +2,7 @@
 title: "Supplementary Information — What Do the Uncertainty Estimates of Two Universal Interatomic Potentials Capture Under Compression?"
 authors: "Anushrut Ghimire"
 affiliation: "Independent researcher"
-date: "December 2026 · Preprint, version 9"
+date: "December 2026 · Preprint"
 keywords: "S1 dataset · S2 models · S3 preprocessing · S4 definitions · S5 protocols · S6 pressure-wise results · S7 resampling · S8 calibration · S9 robustness · S10 negative results · S11 reproducibility · S12 information content · S13 second reference · S14 post-review analyses"
 ---
 
@@ -494,7 +494,7 @@ About half of the variance of u_lat is explained by which elements are present; 
 
 ## S12 · B–C. What does u rank? (MACE-MP-0, within-pressure Spearman)
 
-- **Against different labels at 150 GPa (All):** |ΔE| 0.49; per-element offset-corrected error 0.48; |material offset| 0.12; pressure-specific residual 0.04 (0.04–0.27 across pressures). *Corrected after the v8 audit: an earlier version mislabelled the material offset as a per-element offset; u does not merely encode element identity (see main text §4.3 and the erratum in research/STEP4_RESULTS.md).*
+- **Against different labels at 150 GPa (All):** |ΔE| 0.49; per-element offset-corrected error 0.48; |material offset| 0.12; pressure-specific residual 0.04 (0.04–0.27 across pressures). *Corrected after the numerical audit: an earlier version mislabelled the material offset as a per-element offset; u does not merely encode element identity (see main text §4.3 and the erratum in research/STEP4_RESULTS.md).*
 - **Partial correlation with |ΔE| at 150 GPa:** raw 0.49 → given lookup 0.36 → given strain + pressure mismatch 0.11 → given both 0.09. In N: 0.30 → 0.06 (given LF); in L: 0.56 → 0.11.
 - **Tail recall (top 10% of u within each pressure, 25–150 GPa):** errors > 1 eV/atom (2,527 events): u 0.32, strain 0.21, lookup 0.32. **Errors > 10 eV/atom (185 events): u 0.96, strain 0.51, lookup 0.89.** None of the 185 has u = +∞; they concentrate in Y and lanthanide compounds (Y 66, Pr 53, Nd 52, Sm 47, La 43). ORB-v3 has no error > 10 eV/atom.
 
@@ -537,7 +537,7 @@ Excluding structures with |ΔE| > 10 eV/atom leaves the MACE-MP-0 increments of 
 | ORB-v3 | nearest bin | 0.830 | 471 | 305 | 471 |
 | ORB-v3 | **pre-registered (dev)** | 0.825 | **461** | 294 | 461 |
 
-The E004 ranking by mean IS survives removing > 10 eV/atom errors for MACE-MP-0 (pre-registered 1,668 vs best alternative 3,101). Medians favour narrow, under-covering intervals (constant), so the median IS is not a stand-alone criterion. The pre-registered MACE-MP-0 scale uses cross-model deviation, which is partly a reference-accuracy proxy (v7 §4.8) — its interval advantage is real for this reference but not evidence about uncertainty.
+The E004 ranking by mean IS survives removing > 10 eV/atom errors for MACE-MP-0 (pre-registered 1,668 vs best alternative 3,101). Medians favour narrow, under-covering intervals (constant), so the median IS is not a stand-alone criterion. The pre-registered MACE-MP-0 scale uses cross-model deviation, which is partly a reference-accuracy proxy — its interval advantage is real for this reference but not evidence about uncertainty.
 
 ## S12 · Summary (what u captures, what it misses)
 
@@ -661,9 +661,9 @@ The lanthanide errors against MatPES are far larger than against Alexandria. Tha
 Interpretation follows the frozen rules (protocol §10) in `research/E007_CLAIM_ASSESSMENT.md`.
 
 
-# S14. Analyses added after the v8 review
+# S14. Analyses added after the second review
 
-The v8 review and the v9 audit and re-audit were performed by separate instances of an AI assistant, not by human reviewers (see the main text, *Use of AI tools*).
+The second review and the final audit and re-audit were performed by separate instances of an AI assistant, not by human reviewers (see the main text, *Use of AI tools*).
 
 ## S14.1 E011: strain from MACE-MP-0's own relaxations (pre-registered exploratory)
 
@@ -700,7 +700,7 @@ Gradient-boosted trees replace linear/logistic models in the strain-only test (`
 
 ## S14.4 Per-element offset alignment between references: first version (superseded)
 
-This version gave each structure the unweighted mean of per-element offsets, ignoring stoichiometry; it is wrong (v9 audit V1) and is kept only for transparency. See S14.5.
+This version gave each structure the unweighted mean of per-element offsets, ignoring stoichiometry; it is wrong (final audit, item V1) and is kept only for transparency. See S14.5.
 
 Offsets estimated on E005 materials, applied to E010 materials.
 
