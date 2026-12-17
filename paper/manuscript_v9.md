@@ -230,7 +230,7 @@ A score is useful only if it beats signals that are cheaper or already available
 | **Secondary** | Pre-listed in v6 | Within-pressure AUROC; robustness grid; per-pressure coverage (procedure later redesigned, see 3.8) |
 | **Pre-registered, post-exploration** | Protocol committed before a single test evaluation, after related exploratory test results existed | Calibration transfer E004 (RQ5) |
 | **Pre-registered exploratory test (E011)** | Protocol tagged before any relaxation (`protocol-E011`), after DFT-strain results were seen; reused test split | Strain from the model's own relaxations (RQ3) |
-| **Post hoc (after the v8 review)** | Developed after reviewers' comments; disclosed in Appendix A | Nonlinear sensitivity, tail robustness, reference offset alignment (RQ3, RQ4) |
+| **Post hoc (after the v8 review)** | Developed after the (AI-performed) reviews; disclosed in Appendix A | Nonlinear sensitivity, tail robustness, reference offset alignment (RQ3, RQ4) |
 | **Pre-registered replication (hypothesis-informed)** | Protocol committed before any outcome existed (tag `protocol-E007`; registry E010). New reference labels on materials whose first-reference outcomes had been seen | Reference replication (RQ1, RQ3, RQ4) |
 | **Exploratory** | Developed after inspecting results | Chemistry lookup, incremental value, composition analysis (RQ2, RQ3); second-reference analysis E005; pressure-only permutation; cross-model deviation; error decomposition |
 
@@ -670,11 +670,15 @@ We recommend that evaluations of uMLIP uncertainty under any physical shift:
 - check that permutation controls permute;
 - examine reference dependence before attributing errors to the model.
 
+# Use of AI tools
+
+This work was carried out with extensive assistance from an AI coding and writing assistant (Anthropic's Claude, used through Claude Code). Under the author's direction, the assistant wrote and ran most of the analysis code, drafted and revised the manuscript text, and generated the figures. The reviews and numerical audits referred to in this paper (the v7 and v8 reviews, and the v9 audit and re-audit) were performed by separate instances of the same AI assistant, given the repository and instructed to check the claims independently; they were not human peer reviews. The author defined the research question, approved the protocols before they were frozen, decided how to respond to each review, and takes full responsibility for the content. All numerical results can be reproduced from the code and result files in the repository.
+
 # Data and code availability
 
 The Alexandria high-pressure benchmark (CC-BY-4.0), WBM-MatPES, MPtrj and OMat24 are public. The project repository contains:
 - all code;
-- the frozen protocols (git tags `protocol-v6`, `protocol-v7-E004`, `protocol-E007` and `protocol-E011`);
+- the frozen protocol documents, with the commit and time of each original git tag (`protocol-v6`, `baseline-freeze`, `protocol-v7-E004`, `protocol-E007`, `protocol-E011`) listed in `PROVENANCE.md`; the full original history containing these tags is archived as a git bundle;
 - the experiment registry;
 - the sealed raw outputs of the replication, with checksums;
 - per-structure predictions and scores, and result files;
@@ -699,8 +703,8 @@ The repository has not yet been made public; the link will be added to the next 
 | A10 | Two evaluation-code bugs fixed before the test split was opened; MatterSim package version changed between runs (same checkpoint) | Disclosed | None known |
 | A11 | E011 (model-relaxed strain): protocol tagged before any relaxation; raw outputs committed before the single analysis run; no deviations | Pre-registered exploratory | Practical strain claim restricted to non-lanthanide compounds |
 | A12 | After the v8 review: nonlinear sensitivity of incremental value, catastrophic-tail robustness, per-element offset alignment between references | Post hoc, exploratory; the nonlinear and corrected (stoichiometry-weighted) alignment code was committed before running, the latter after the auditor's alignment results were known; the tail analysis and the first, superseded alignment were committed together with their results. Huber was chosen as the primary alignment fit after both fits were seen | Incremental value reported as a range; tail and reference results qualified |
+| A13 | v8 errors corrected after an AI-performed numerical audit: "per-element offsets" label (actually material offsets), reference MAE ratio, ORB-v3 head wording, non-lanthanide 25–150 GPa trend | Corrected | Wording of RQ2–RQ4 answers |
 | A14 | v9 draft alignment (unweighted per-element means) wrong; replaced by a stoichiometry-weighted fit | Corrected; superseded version kept in Supplementary S14.4 | E010 H1-N reinterpreted as an offset artefact; lanthanide alignment result estimator-dependent |
-| A13 | v8 errors corrected after independent numerical audit: "per-element offsets" label (actually material offsets), reference MAE ratio, ORB-v3 head wording, non-lanthanide 25–150 GPa trend | Corrected | Wording of RQ2–RQ4 answers |
 
 # References
 

@@ -663,6 +663,8 @@ Interpretation follows the frozen rules (protocol §10) in `research/E007_CLAIM_
 
 # S14. Analyses added after the v8 review
 
+The v8 review and the v9 audit and re-audit were performed by separate instances of an AI assistant, not by human reviewers (see the main text, *Use of AI tools*).
+
 ## S14.1 E011: strain from MACE-MP-0's own relaxations (pre-registered exploratory)
 
 Protocol `research/protocols/protocol-E011.md` (tag `protocol-E011`); code `pbu/e011_model_strain.py`; raw outputs `research/results/e011/` (committed before the single analysis run); result `research/results/E011_model_strain.json`.
@@ -719,7 +721,7 @@ Offsets estimated on E005 materials, applied to E010 materials.
 
 ## S14.5 Stoichiometry-weighted offset alignment (post hoc; corrects S14.4)
 
-Per pressure, the per-atom difference between the references' errors is regressed on element atom fractions (E005 materials) and applied to the disjoint E010 materials. Script `research/audit/reference_offset_alignment_v2.py` (committed before running, after the auditor's independent numbers were known).
+Per pressure, the per-atom difference between the references' errors is regressed on element atom fractions (E005 materials) and applied to the disjoint E010 materials. Script `research/audit/reference_offset_alignment_v2.py` (committed before running, after the (AI) auditor's numbers were known).
 
 Out-of-sample R²: huber: N_25 0.87, L_25 0.97, N_50 0.88, L_50 0.59, N_75 0.67, L_75 0.29, N_100 0.38, L_100 0.07, N_125 0.22, L_125 0.04, N_150 0.12, L_150 0.02; ols: N_25 0.84, L_25 0.97, N_50 0.62, L_50 0.67, N_75 -0.81, L_75 0.40, N_100 -4.54, L_100 0.26, N_125 -5.65, L_125 0.23, N_150 -5.19, L_150 0.22
 
