@@ -1,0 +1,3334 @@
+{
+  "analysis_label": "secondary (coverage pre-listed); group variants exploratory",
+  "note": "Supersedes calibration_test.json conformal numbers (there s(u) and the quantile shared the calibration split, on which C was also fitted, so no finite-sample guarantee). Here: C and s(u) fitted on calibration; conformal quantile on the chemsys-disjoint VALIDATION split (used before only to choose the best baseline score); evaluated on test. Target 90%. Coverage is empirical; validity assumes exchangeable chemical systems.",
+  "mace_mp_0_medium": {
+    "results": {
+      "none": {
+        "quantiles": {
+          "structure": {
+            "pooled": 0.9490205299180273,
+            "0.0": 0.06818010668470009,
+            "25.0": 0.11167675418322887,
+            "50.0": 0.23247189040859267,
+            "75.0": 0.5446428244527018,
+            "100.0": 1.0552762945867744,
+            "125.0": 1.839328525379475,
+            "150.0": 2.999458088467513
+          },
+          "group_weighted": {
+            "pooled": 0.8762289606300863,
+            "0.0": 0.07048350937224086,
+            "25.0": 0.1129269290228521,
+            "50.0": 0.22817224542597123,
+            "75.0": 0.5056991491932994,
+            "100.0": 0.9411942180753717,
+            "125.0": 1.6262319761334663,
+            "150.0": 2.5658530537071695
+          },
+          "group_max": {
+            "pooled": 2.6406328565464854,
+            "0.0": 0.07076659140610175,
+            "25.0": 0.11595218919830108,
+            "50.0": 0.23902276809575396,
+            "75.0": 0.5225717998602342,
+            "100.0": 0.9644553150586406,
+            "125.0": 1.674706965868899,
+            "150.0": 2.62994272573097
+          }
+        },
+        "variants": {
+          "structure|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 1.0,
+                "coverage_CI95": [
+                  1.0,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 1.0,
+                "median_halfwidth_meV": 949.0205299180274,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 1.0,
+                "coverage_CI95": [
+                  1.0,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 1.0,
+                "median_halfwidth_meV": 949.0205299180274,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9989010989010989,
+                "coverage_CI95": [
+                  0.9975660373827798,
+                  0.9997268505872713
+                ],
+                "group_simultaneous_coverage": 0.9987472596304416,
+                "median_halfwidth_meV": 949.0205299180274,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9706043956043956,
+                "coverage_CI95": [
+                  0.9631837502442838,
+                  0.9772354729229269
+                ],
+                "group_simultaneous_coverage": 0.9743188224240527,
+                "median_halfwidth_meV": 949.0205299180274,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8815934065934066,
+                "coverage_CI95": [
+                  0.8696037891887828,
+                  0.8935996293987254
+                ],
+                "group_simultaneous_coverage": 0.8872533667397432,
+                "median_halfwidth_meV": 949.0205299180274,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.7686813186813187,
+                "coverage_CI95": [
+                  0.7525675407084235,
+                  0.7844765899708264
+                ],
+                "group_simultaneous_coverage": 0.7782649545881616,
+                "median_halfwidth_meV": 949.0205299180274,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.6508241758241758,
+                "coverage_CI95": [
+                  0.6336835494549701,
+                  0.6695168923379448
+                ],
+                "group_simultaneous_coverage": 0.6605073598496711,
+                "median_halfwidth_meV": 949.0205299180274,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7870341371750704,
+              "p10": 0.60952380952381
+            }
+          },
+          "structure|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.904945054945055,
+                "coverage_CI95": [
+                  0.894226724137931,
+                  0.914506466967476
+                ],
+                "group_simultaneous_coverage": 0.8953961791418729,
+                "median_halfwidth_meV": 68.18010668470009,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9038461538461539,
+                "coverage_CI95": [
+                  0.8931095654779091,
+                  0.9135309955345416
+                ],
+                "group_simultaneous_coverage": 0.8966489195114312,
+                "median_halfwidth_meV": 111.67675418322887,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8994505494505495,
+                "coverage_CI95": [
+                  0.8892209921710972,
+                  0.9095721408820107
+                ],
+                "group_simultaneous_coverage": 0.8963357344190417,
+                "median_halfwidth_meV": 232.47189040859269,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9071428571428571,
+                "coverage_CI95": [
+                  0.8958933429682567,
+                  0.9180557751351847
+                ],
+                "group_simultaneous_coverage": 0.9101158784841842,
+                "median_halfwidth_meV": 544.6428244527018,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8958791208791209,
+                "coverage_CI95": [
+                  0.8841981358607649,
+                  0.9076206140350878
+                ],
+                "group_simultaneous_coverage": 0.9013466958972753,
+                "median_halfwidth_meV": 1055.2762945867744,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8892857142857142,
+                "coverage_CI95": [
+                  0.8764164807277922,
+                  0.9015590855596453
+                ],
+                "group_simultaneous_coverage": 0.8969621046038209,
+                "median_halfwidth_meV": 1839.3285253794752,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.889010989010989,
+                "coverage_CI95": [
+                  0.876059548164552,
+                  0.901633677604158
+                ],
+                "group_simultaneous_coverage": 0.8963357344190417,
+                "median_halfwidth_meV": 2999.458088467513,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8180394613216411,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9997252747252747,
+                "coverage_CI95": [
+                  0.9991710359962186,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 0.9996868149076104,
+                "median_halfwidth_meV": 876.2289606300862,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 1.0,
+                "coverage_CI95": [
+                  1.0,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 1.0,
+                "median_halfwidth_meV": 876.2289606300862,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9980769230769231,
+                "coverage_CI95": [
+                  0.9964324427899653,
+                  0.9994488839900799
+                ],
+                "group_simultaneous_coverage": 0.9978077043532728,
+                "median_halfwidth_meV": 876.2289606300862,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.964010989010989,
+                "coverage_CI95": [
+                  0.9559444574847801,
+                  0.9710668079037413
+                ],
+                "group_simultaneous_coverage": 0.9686814907610398,
+                "median_halfwidth_meV": 876.2289606300862,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8656593406593407,
+                "coverage_CI95": [
+                  0.8525460330998773,
+                  0.8782980913543189
+                ],
+                "group_simultaneous_coverage": 0.871594112120263,
+                "median_halfwidth_meV": 876.2289606300862,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.7434065934065934,
+                "coverage_CI95": [
+                  0.7268906985480984,
+                  0.7608340879234553
+                ],
+                "group_simultaneous_coverage": 0.7541497024741622,
+                "median_halfwidth_meV": 876.2289606300862,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.6337912087912088,
+                "coverage_CI95": [
+                  0.6174516441602109,
+                  0.652810644381573
+                ],
+                "group_simultaneous_coverage": 0.641716254306295,
+                "median_halfwidth_meV": 876.2289606300862,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7635452552458503,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9118131868131868,
+                "coverage_CI95": [
+                  0.9012311901504788,
+                  0.9211996232228935
+                ],
+                "group_simultaneous_coverage": 0.9029126213592233,
+                "median_halfwidth_meV": 70.48350937224086,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9043956043956044,
+                "coverage_CI95": [
+                  0.8934663349805272,
+                  0.9140894114392681
+                ],
+                "group_simultaneous_coverage": 0.8972752896962105,
+                "median_halfwidth_meV": 112.92692902285211,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8945054945054945,
+                "coverage_CI95": [
+                  0.8837948706221257,
+                  0.9050388165950055
+                ],
+                "group_simultaneous_coverage": 0.8910115878484184,
+                "median_halfwidth_meV": 228.17224542597123,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8912087912087913,
+                "coverage_CI95": [
+                  0.8790541798038186,
+                  0.9024474860914936
+                ],
+                "group_simultaneous_coverage": 0.894456623864704,
+                "median_halfwidth_meV": 505.6991491932994,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8804945054945055,
+                "coverage_CI95": [
+                  0.8684696253685098,
+                  0.8924764335551151
+                ],
+                "group_simultaneous_coverage": 0.8863138114625744,
+                "median_halfwidth_meV": 941.1942180753717,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8725274725274725,
+                "coverage_CI95": [
+                  0.8587743433759848,
+                  0.8852619794797886
+                ],
+                "group_simultaneous_coverage": 0.8797369245223927,
+                "median_halfwidth_meV": 1626.2319761334663,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8686813186813187,
+                "coverage_CI95": [
+                  0.8555921127627559,
+                  0.8816920233795208
+                ],
+                "group_simultaneous_coverage": 0.8775446288756655,
+                "median_halfwidth_meV": 2565.8530537071697,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8036329470717194,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_max|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 1.0,
+                "coverage_CI95": [
+                  1.0,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 1.0,
+                "median_halfwidth_meV": 2640.6328565464855,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 1.0,
+                "coverage_CI95": [
+                  1.0,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 1.0,
+                "median_halfwidth_meV": 2640.6328565464855,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 1.0,
+                "coverage_CI95": [
+                  1.0,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 1.0,
+                "median_halfwidth_meV": 2640.6328565464855,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 1.0,
+                "coverage_CI95": [
+                  1.0,
+                  1.0
+                ],
+                "group_simultaneous_coverage": 1.0,
+                "median_halfwidth_meV": 2640.6328565464855,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9760989010989011,
+                "coverage_CI95": [
+                  0.9689946002011134,
+                  0.982706900973171
+                ],
+                "group_simultaneous_coverage": 0.9808957093642343,
+                "median_halfwidth_meV": 2640.6328565464855,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9321428571428572,
+                "coverage_CI95": [
+                  0.9212529163417948,
+                  0.9417484191393725
+                ],
+                "group_simultaneous_coverage": 0.9376761666144692,
+                "median_halfwidth_meV": 2640.6328565464855,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8730769230769231,
+                "coverage_CI95": [
+                  0.8595143582623601,
+                  0.885856491823787
+                ],
+                "group_simultaneous_coverage": 0.8813028499843407,
+                "median_halfwidth_meV": 2640.6328565464855,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.9439398684622612,
+              "p10": 0.8571428571428571
+            }
+          },
+          "group_max|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9137362637362637,
+                "coverage_CI95": [
+                  0.9031688419011502,
+                  0.9232494930982147
+                ],
+                "group_simultaneous_coverage": 0.9051049170059505,
+                "median_halfwidth_meV": 70.76659140610175,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9101648351648352,
+                "coverage_CI95": [
+                  0.8999097815345521,
+                  0.9195827344712075
+                ],
+                "group_simultaneous_coverage": 0.9038521766363921,
+                "median_halfwidth_meV": 115.95218919830108,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9054945054945055,
+                "coverage_CI95": [
+                  0.8950235429466132,
+                  0.9150486346247674
+                ],
+                "group_simultaneous_coverage": 0.902286251174444,
+                "median_halfwidth_meV": 239.02276809575395,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8997252747252747,
+                "coverage_CI95": [
+                  0.8879129604416264,
+                  0.9109635168561914
+                ],
+                "group_simultaneous_coverage": 0.9032258064516129,
+                "median_halfwidth_meV": 522.5717998602341,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8832417582417582,
+                "coverage_CI95": [
+                  0.8711872500609094,
+                  0.8951603839451442
+                ],
+                "group_simultaneous_coverage": 0.8888192922016912,
+                "median_halfwidth_meV": 964.4553150586406,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8782967032967033,
+                "coverage_CI95": [
+                  0.8652148336854798,
+                  0.8907991038433111
+                ],
+                "group_simultaneous_coverage": 0.8853742561854056,
+                "median_halfwidth_meV": 1674.7069658688988,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8725274725274725,
+                "coverage_CI95": [
+                  0.8589041095890411,
+                  0.885361127132536
+                ],
+                "group_simultaneous_coverage": 0.8809896648919512,
+                "median_halfwidth_meV": 2629.9427257309703,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8152207954901347,
+              "p10": 0.5714285714285714
+            }
+          }
+        }
+      },
+      "baseline": {
+        "quantiles": {
+          "structure": {
+            "pooled": 2.2805746889590943,
+            "0.0": 2.280034597491461,
+            "25.0": 1.9339256873072308,
+            "50.0": 1.9095545219754815,
+            "75.0": 2.0723959829277954,
+            "100.0": 2.386234707176898,
+            "125.0": 2.7059219440920894,
+            "150.0": 2.8693783987724393
+          },
+          "group_weighted": {
+            "pooled": 2.2751948980234507,
+            "0.0": 2.3249336306218664,
+            "25.0": 1.9640964494464712,
+            "50.0": 1.932227321179167,
+            "75.0": 2.0867302256816638,
+            "100.0": 2.303229214329921,
+            "125.0": 2.5876770771805524,
+            "150.0": 2.7630501028242658
+          },
+          "group_max": {
+            "pooled": 4.002041524554895,
+            "0.0": 2.3797786972360364,
+            "25.0": 2.0265661525334417,
+            "50.0": 2.003100375761575,
+            "75.0": 2.1590108488474242,
+            "100.0": 2.4542890943903575,
+            "125.0": 2.785320708374356,
+            "150.0": 2.8706648075676187
+          }
+        },
+        "variants": {
+          "structure|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9046703296703297,
+                "coverage_CI95": [
+                  0.8945913199215247,
+                  0.914704934924734
+                ],
+                "group_simultaneous_coverage": 0.8938302536799249,
+                "median_halfwidth_meV": 49.3112638029269,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9351648351648352,
+                "coverage_CI95": [
+                  0.9266992320733157,
+                  0.94315084823843
+                ],
+                "group_simultaneous_coverage": 0.9276542436580019,
+                "median_halfwidth_meV": 107.86866195216126,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9318681318681319,
+                "coverage_CI95": [
+                  0.9230959412023643,
+                  0.9407245310660233
+                ],
+                "group_simultaneous_coverage": 0.925148762918885,
+                "median_halfwidth_meV": 231.75507985235691,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.914010989010989,
+                "coverage_CI95": [
+                  0.9041066852012829,
+                  0.9244348838634553
+                ],
+                "group_simultaneous_coverage": 0.9091763232070154,
+                "median_halfwidth_meV": 440.38683561954724,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8854395604395604,
+                "coverage_CI95": [
+                  0.8732234845828976,
+                  0.8972879300298932
+                ],
+                "group_simultaneous_coverage": 0.8816160350767304,
+                "median_halfwidth_meV": 761.7611046258941,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.853021978021978,
+                "coverage_CI95": [
+                  0.8403713427805706,
+                  0.8658328755353932
+                ],
+                "group_simultaneous_coverage": 0.8531161916692765,
+                "median_halfwidth_meV": 1083.0300679853856,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8362637362637363,
+                "coverage_CI95": [
+                  0.8220349006030825,
+                  0.8500555361239369
+                ],
+                "group_simultaneous_coverage": 0.8405887879736924,
+                "median_halfwidth_meV": 1383.4265156993845,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8120889445662387,
+              "p10": 0.5714285714285714
+            }
+          },
+          "structure|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9046703296703297,
+                "coverage_CI95": [
+                  0.8945913199215247,
+                  0.914704934924734
+                ],
+                "group_simultaneous_coverage": 0.8938302536799249,
+                "median_halfwidth_meV": 49.299585784676886,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9035714285714286,
+                "coverage_CI95": [
+                  0.8932706287844114,
+                  0.9125791236896744
+                ],
+                "group_simultaneous_coverage": 0.892890698402756,
+                "median_halfwidth_meV": 91.47254734286254,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8931318681318682,
+                "coverage_CI95": [
+                  0.8825493555730665,
+                  0.9036864548733373
+                ],
+                "group_simultaneous_coverage": 0.8831819605386784,
+                "median_halfwidth_meV": 194.05150941355322,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.893956043956044,
+                "coverage_CI95": [
+                  0.8830290279608909,
+                  0.905390630349342
+                ],
+                "group_simultaneous_coverage": 0.8875665518321328,
+                "median_halfwidth_meV": 400.1868097066313,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8950549450549451,
+                "coverage_CI95": [
+                  0.8837177453771824,
+                  0.9063183065611892
+                ],
+                "group_simultaneous_coverage": 0.8910115878484184,
+                "median_halfwidth_meV": 797.0538282459754,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8928571428571429,
+                "coverage_CI95": [
+                  0.8811552926183692,
+                  0.9033661674122251
+                ],
+                "group_simultaneous_coverage": 0.8916379580331977,
+                "median_halfwidth_meV": 1285.0247094563656,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8843406593406593,
+                "coverage_CI95": [
+                  0.8728875911520652,
+                  0.89576440112419
+                ],
+                "group_simultaneous_coverage": 0.8863138114625744,
+                "median_halfwidth_meV": 1740.6025681398044,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8149076103977451,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9041208791208791,
+                "coverage_CI95": [
+                  0.894042422816779,
+                  0.9140615400090256
+                ],
+                "group_simultaneous_coverage": 0.8932038834951457,
+                "median_halfwidth_meV": 49.1949403642268,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9348901098901099,
+                "coverage_CI95": [
+                  0.9263118886978632,
+                  0.9428210170534272
+                ],
+                "group_simultaneous_coverage": 0.9273410585656123,
+                "median_halfwidth_meV": 107.61420378746281,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9307692307692308,
+                "coverage_CI95": [
+                  0.9219947143490268,
+                  0.9393116069662519
+                ],
+                "group_simultaneous_coverage": 0.9238960225493267,
+                "median_halfwidth_meV": 231.20837823196482,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.914010989010989,
+                "coverage_CI95": [
+                  0.9041066852012829,
+                  0.9244348838634553
+                ],
+                "group_simultaneous_coverage": 0.9091763232070154,
+                "median_halfwidth_meV": 439.3479794409214,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8843406593406593,
+                "coverage_CI95": [
+                  0.8722270403834574,
+                  0.8961730883625637
+                ],
+                "group_simultaneous_coverage": 0.8803632947071719,
+                "median_halfwidth_meV": 759.9641384902825,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.853021978021978,
+                "coverage_CI95": [
+                  0.8403713427805706,
+                  0.8658328755353932
+                ],
+                "group_simultaneous_coverage": 0.8531161916692765,
+                "median_halfwidth_meV": 1080.4752403048954,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8362637362637363,
+                "coverage_CI95": [
+                  0.8220349006030825,
+                  0.8500555361239369
+                ],
+                "group_simultaneous_coverage": 0.8405887879736924,
+                "median_halfwidth_meV": 1380.1630639627147,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8117757594738491,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9085164835164835,
+                "coverage_CI95": [
+                  0.8988689624738366,
+                  0.9186595309060271
+                ],
+                "group_simultaneous_coverage": 0.8982148449733792,
+                "median_halfwidth_meV": 50.270406024815706,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.906043956043956,
+                "coverage_CI95": [
+                  0.8959543055191364,
+                  0.9150258895773444
+                ],
+                "group_simultaneous_coverage": 0.8957093642342624,
+                "median_halfwidth_meV": 92.89959104276531,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8956043956043956,
+                "coverage_CI95": [
+                  0.8852837346475221,
+                  0.9063113384422733
+                ],
+                "group_simultaneous_coverage": 0.8856874412777952,
+                "median_halfwidth_meV": 196.35554988868668,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8950549450549451,
+                "coverage_CI95": [
+                  0.8842774599244024,
+                  0.9062680458801831
+                ],
+                "group_simultaneous_coverage": 0.8885061071093016,
+                "median_halfwidth_meV": 402.954801405364,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8868131868131868,
+                "coverage_CI95": [
+                  0.8748250322095145,
+                  0.8986742314095247
+                ],
+                "group_simultaneous_coverage": 0.8828687754462887,
+                "median_halfwidth_meV": 769.3282044252578,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8848901098901099,
+                "coverage_CI95": [
+                  0.8729005695475922,
+                  0.8958913034635582
+                ],
+                "group_simultaneous_coverage": 0.8838083307234575,
+                "median_halfwidth_meV": 1228.8709922068879,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8793956043956044,
+                "coverage_CI95": [
+                  0.8674138733651009,
+                  0.8911765231693364
+                ],
+                "group_simultaneous_coverage": 0.8813028499843407,
+                "median_halfwidth_meV": 1676.1024293388368,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8114625743814594,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_max|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9717032967032967,
+                "coverage_CI95": [
+                  0.9661650522902843,
+                  0.9771224704872876
+                ],
+                "group_simultaneous_coverage": 0.9683683056686502,
+                "median_halfwidth_meV": 86.53333141115725,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9892857142857143,
+                "coverage_CI95": [
+                  0.985760445233684,
+                  0.9923524411250721
+                ],
+                "group_simultaneous_coverage": 0.9877857813968055,
+                "median_halfwidth_meV": 189.29214045068582,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9881868131868132,
+                "coverage_CI95": [
+                  0.9847131088459482,
+                  0.9916017820521373
+                ],
+                "group_simultaneous_coverage": 0.9868462261196367,
+                "median_halfwidth_meV": 406.6928645599398,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9829670329670329,
+                "coverage_CI95": [
+                  0.9784622304832604,
+                  0.9873666278401536
+                ],
+                "group_simultaneous_coverage": 0.981835264641403,
+                "median_halfwidth_meV": 772.8080170095981,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9728021978021978,
+                "coverage_CI95": [
+                  0.9661610270768729,
+                  0.9791096877284343
+                ],
+                "group_simultaneous_coverage": 0.9727528969621047,
+                "median_halfwidth_meV": 1336.7681344806485,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9593406593406594,
+                "coverage_CI95": [
+                  0.9516607438183711,
+                  0.9671548657948157
+                ],
+                "group_simultaneous_coverage": 0.9608518634512997,
+                "median_halfwidth_meV": 1900.54345749023,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.9392857142857143,
+                "coverage_CI95": [
+                  0.9297764455188606,
+                  0.9484623897682083
+                ],
+                "group_simultaneous_coverage": 0.940181647353586,
+                "median_halfwidth_meV": 2427.690874937417,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.951143125587222,
+              "p10": 0.9285714285714286
+            }
+          },
+          "group_max|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9148351648351648,
+                "coverage_CI95": [
+                  0.9051589177800168,
+                  0.9241418038900683
+                ],
+                "group_simultaneous_coverage": 0.9047917319135609,
+                "median_halfwidth_meV": 51.45628235730049,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9151098901098901,
+                "coverage_CI95": [
+                  0.9054486713455485,
+                  0.9235821999967008
+                ],
+                "group_simultaneous_coverage": 0.9057312871907297,
+                "median_halfwidth_meV": 95.85433894782776,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9046703296703297,
+                "coverage_CI95": [
+                  0.8940373303762802,
+                  0.9148445102320515
+                ],
+                "group_simultaneous_coverage": 0.8953961791418729,
+                "median_halfwidth_meV": 203.5577654107853,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.903021978021978,
+                "coverage_CI95": [
+                  0.8930661666077692,
+                  0.9143114298015342
+                ],
+                "group_simultaneous_coverage": 0.8969621046038209,
+                "median_halfwidth_meV": 416.91243895465504,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9021978021978022,
+                "coverage_CI95": [
+                  0.8911119396444884,
+                  0.9137271654469098
+                ],
+                "group_simultaneous_coverage": 0.8982148449733792,
+                "median_halfwidth_meV": 819.7854605092558,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8978021978021978,
+                "coverage_CI95": [
+                  0.8865410085809273,
+                  0.9083608940559883
+                ],
+                "group_simultaneous_coverage": 0.8966489195114312,
+                "median_halfwidth_meV": 1322.7306655449283,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8846153846153846,
+                "coverage_CI95": [
+                  0.8728944706237218,
+                  0.8964065417126901
+                ],
+                "group_simultaneous_coverage": 0.886626996554964,
+                "median_halfwidth_meV": 1741.3829205860081,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8264954588161604,
+              "p10": 0.5714285714285714
+            }
+          }
+        }
+      },
+      "C": {
+        "quantiles": {
+          "structure": {
+            "pooled": 2.190128579236213,
+            "0.0": 2.3735488723574494,
+            "25.0": 1.9506713509868692,
+            "50.0": 1.905914873813759,
+            "75.0": 1.9601576496611313,
+            "100.0": 2.1598021278178274,
+            "125.0": 2.4412391957205286,
+            "150.0": 2.788448306317769
+          },
+          "group_weighted": {
+            "pooled": 2.169517680604799,
+            "0.0": 2.411354925739963,
+            "25.0": 2.0059359310073566,
+            "50.0": 1.919114687937875,
+            "75.0": 1.918627653811829,
+            "100.0": 2.07105980333065,
+            "125.0": 2.3774229860708203,
+            "150.0": 2.6468600774148583
+          },
+          "group_max": {
+            "pooled": 3.997260945435826,
+            "0.0": 2.4568399378603263,
+            "25.0": 2.0463199902488647,
+            "50.0": 1.966105123201756,
+            "75.0": 2.0190148486840065,
+            "100.0": 2.1861180510694753,
+            "125.0": 2.475751699945128,
+            "150.0": 2.834163512032941
+          }
+        },
+        "variants": {
+          "structure|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8903846153846153,
+                "coverage_CI95": [
+                  0.879302635475498,
+                  0.9008662913244678
+                ],
+                "group_simultaneous_coverage": 0.8784841841528344,
+                "median_halfwidth_meV": 47.3985049661915,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9271978021978022,
+                "coverage_CI95": [
+                  0.9186629797719017,
+                  0.9354411090071448
+                ],
+                "group_simultaneous_coverage": 0.9195114312558722,
+                "median_halfwidth_meV": 111.87603697004849,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9324175824175824,
+                "coverage_CI95": [
+                  0.9238542666610888,
+                  0.9405985388777429
+                ],
+                "group_simultaneous_coverage": 0.9254619480112747,
+                "median_halfwidth_meV": 204.52287960620814,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.921978021978022,
+                "coverage_CI95": [
+                  0.9128746414314282,
+                  0.931037331788526
+                ],
+                "group_simultaneous_coverage": 0.9176323207015346,
+                "median_halfwidth_meV": 423.09965407697086,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8997252747252747,
+                "coverage_CI95": [
+                  0.8884610633245523,
+                  0.9103215083038079
+                ],
+                "group_simultaneous_coverage": 0.8988412151581585,
+                "median_halfwidth_meV": 724.9460769043325,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8725274725274725,
+                "coverage_CI95": [
+                  0.8597485972127811,
+                  0.8837878201419102
+                ],
+                "group_simultaneous_coverage": 0.8737864077669902,
+                "median_halfwidth_meV": 1051.0200545055886,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8510989010989011,
+                "coverage_CI95": [
+                  0.8386212275938224,
+                  0.8645190954692682
+                ],
+                "group_simultaneous_coverage": 0.8565612276855622,
+                "median_halfwidth_meV": 1445.1795782699596,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8186658315064202,
+              "p10": 0.5714285714285714
+            }
+          },
+          "structure|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.906043956043956,
+                "coverage_CI95": [
+                  0.8963224730270797,
+                  0.9156211167779815
+                ],
+                "group_simultaneous_coverage": 0.8957093642342624,
+                "median_halfwidth_meV": 51.368065364074226,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9038461538461539,
+                "coverage_CI95": [
+                  0.89411675234253,
+                  0.9125399159317317
+                ],
+                "group_simultaneous_coverage": 0.8938302536799249,
+                "median_halfwidth_meV": 99.64409498529456,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9038461538461539,
+                "coverage_CI95": [
+                  0.8942139652112859,
+                  0.9140437279778775
+                ],
+                "group_simultaneous_coverage": 0.894456623864704,
+                "median_halfwidth_meV": 177.98187831174417,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8983516483516484,
+                "coverage_CI95": [
+                  0.8875409941958787,
+                  0.9090432562371462
+                ],
+                "group_simultaneous_coverage": 0.8935170685875352,
+                "median_halfwidth_meV": 378.6727552759383,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.896978021978022,
+                "coverage_CI95": [
+                  0.8857295165195658,
+                  0.9078699729391222
+                ],
+                "group_simultaneous_coverage": 0.8963357344190417,
+                "median_halfwidth_meV": 714.9078343140935,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8945054945054945,
+                "coverage_CI95": [
+                  0.8831717787311489,
+                  0.9057445296258301
+                ],
+                "group_simultaneous_coverage": 0.8963357344190417,
+                "median_halfwidth_meV": 1171.525442329128,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8942307692307693,
+                "coverage_CI95": [
+                  0.882272568724248,
+                  0.9062684523445931
+                ],
+                "group_simultaneous_coverage": 0.8994675853429377,
+                "median_halfwidth_meV": 1839.9871978097542,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8233636078922644,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8873626373626373,
+                "coverage_CI95": [
+                  0.8762045014946369,
+                  0.898147371458083
+                ],
+                "group_simultaneous_coverage": 0.8750391481365487,
+                "median_halfwidth_meV": 46.95244632360741,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9263736263736264,
+                "coverage_CI95": [
+                  0.9176371722248692,
+                  0.9345206294846705
+                ],
+                "group_simultaneous_coverage": 0.9185718759787034,
+                "median_halfwidth_meV": 110.82319209183676,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9302197802197802,
+                "coverage_CI95": [
+                  0.9216734050025075,
+                  0.9382786913806561
+                ],
+                "group_simultaneous_coverage": 0.9229564672721579,
+                "median_halfwidth_meV": 202.5981522731497,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9208791208791208,
+                "coverage_CI95": [
+                  0.9113080798510873,
+                  0.9297567523327748
+                ],
+                "group_simultaneous_coverage": 0.9163795803319762,
+                "median_halfwidth_meV": 419.11794078221635,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8980769230769231,
+                "coverage_CI95": [
+                  0.8870206500730468,
+                  0.9091408255878892
+                ],
+                "group_simultaneous_coverage": 0.8972752896962105,
+                "median_halfwidth_meV": 718.123742249658,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8703296703296703,
+                "coverage_CI95": [
+                  0.8577219653650827,
+                  0.8821935198992813
+                ],
+                "group_simultaneous_coverage": 0.871594112120263,
+                "median_halfwidth_meV": 1041.1290974136755,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8491758241758242,
+                "coverage_CI95": [
+                  0.8365661206112582,
+                  0.8629061472990337
+                ],
+                "group_simultaneous_coverage": 0.8543689320388349,
+                "median_halfwidth_meV": 1431.5792581452392,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8149076103977451,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9098901098901099,
+                "coverage_CI95": [
+                  0.8999170583356373,
+                  0.9192095541296719
+                ],
+                "group_simultaneous_coverage": 0.9000939555277169,
+                "median_halfwidth_meV": 52.18625952216704,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9087912087912088,
+                "coverage_CI95": [
+                  0.898788812318553,
+                  0.9174713188509169
+                ],
+                "group_simultaneous_coverage": 0.8994675853429377,
+                "median_halfwidth_meV": 102.46711745809496,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9054945054945055,
+                "coverage_CI95": [
+                  0.8954424127007001,
+                  0.9158222440740145
+                ],
+                "group_simultaneous_coverage": 0.8963357344190417,
+                "median_halfwidth_meV": 179.21452922572496,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8934065934065935,
+                "coverage_CI95": [
+                  0.8826140211875284,
+                  0.9045423965149981
+                ],
+                "group_simultaneous_coverage": 0.8885061071093016,
+                "median_halfwidth_meV": 370.64978938971365,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8895604395604395,
+                "coverage_CI95": [
+                  0.8777780562792148,
+                  0.9011894084354739
+                ],
+                "group_simultaneous_coverage": 0.8888192922016912,
+                "median_halfwidth_meV": 685.5335772032229,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.890934065934066,
+                "coverage_CI95": [
+                  0.8795349728972908,
+                  0.9022904998741117
+                ],
+                "group_simultaneous_coverage": 0.8925775133103664,
+                "median_halfwidth_meV": 1140.900703315966,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8868131868131868,
+                "coverage_CI95": [
+                  0.8749632098422816,
+                  0.899088338985807
+                ],
+                "group_simultaneous_coverage": 0.8919511431255872,
+                "median_halfwidth_meV": 1746.5587028465686,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8192922016911995,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_max|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.968956043956044,
+                "coverage_CI95": [
+                  0.963175460786494,
+                  0.9746526665344744
+                ],
+                "group_simultaneous_coverage": 0.9658628249295333,
+                "median_halfwidth_meV": 86.50825096281665,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9862637362637363,
+                "coverage_CI95": [
+                  0.9823250803031868,
+                  0.9897663464479228
+                ],
+                "group_simultaneous_coverage": 0.9846539304729095,
+                "median_halfwidth_meV": 204.18788081678085,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9898351648351649,
+                "coverage_CI95": [
+                  0.9867214398305757,
+                  0.9927946858913758
+                ],
+                "group_simultaneous_coverage": 0.9884121515815847,
+                "median_halfwidth_meV": 373.28005617965846,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9876373626373627,
+                "coverage_CI95": [
+                  0.9836827238633911,
+                  0.9912064961362227
+                ],
+                "group_simultaneous_coverage": 0.9865330410272471,
+                "median_halfwidth_meV": 772.2102434091279,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9791208791208791,
+                "coverage_CI95": [
+                  0.9735406061601258,
+                  0.9843242927476062
+                ],
+                "group_simultaneous_coverage": 0.9796429689946758,
+                "median_halfwidth_meV": 1323.1180434927642,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9642857142857143,
+                "coverage_CI95": [
+                  0.957259981154529,
+                  0.9711381861880208
+                ],
+                "group_simultaneous_coverage": 0.9655496398371437,
+                "median_halfwidth_meV": 1918.2441873847206,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.9469780219780219,
+                "coverage_CI95": [
+                  0.9380408788668145,
+                  0.955171851140338
+                ],
+                "group_simultaneous_coverage": 0.949577200125274,
+                "median_halfwidth_meV": 2637.6350421282204,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.9599123081741309,
+              "p10": 1.0
+            }
+          },
+          "group_max|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.914010989010989,
+                "coverage_CI95": [
+                  0.9046824621713493,
+                  0.9230774512496568
+                ],
+                "group_simultaneous_coverage": 0.9044785468211713,
+                "median_halfwidth_meV": 53.17064080156488,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9134615384615384,
+                "coverage_CI95": [
+                  0.9040505214980417,
+                  0.9224910151872319
+                ],
+                "group_simultaneous_coverage": 0.9044785468211713,
+                "median_halfwidth_meV": 104.53001392341537,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9115384615384615,
+                "coverage_CI95": [
+                  0.9018204919655126,
+                  0.921184004314282
+                ],
+                "group_simultaneous_coverage": 0.9029126213592233,
+                "median_halfwidth_meV": 183.60268215210226,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9035714285714286,
+                "coverage_CI95": [
+                  0.8931781995071152,
+                  0.9137909094725037
+                ],
+                "group_simultaneous_coverage": 0.8988412151581585,
+                "median_halfwidth_meV": 390.0430742529193,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8991758241758242,
+                "coverage_CI95": [
+                  0.888125030231412,
+                  0.9102465881892664
+                ],
+                "group_simultaneous_coverage": 0.8985280300657689,
+                "median_halfwidth_meV": 723.6185673287054,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8983516483516484,
+                "coverage_CI95": [
+                  0.8872412507667334,
+                  0.9094993277896728
+                ],
+                "group_simultaneous_coverage": 0.8997807704353272,
+                "median_halfwidth_meV": 1188.08763617252,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8961538461538462,
+                "coverage_CI95": [
+                  0.8842767893811246,
+                  0.9080116848311186
+                ],
+                "group_simultaneous_coverage": 0.9004071406201065,
+                "median_halfwidth_meV": 1870.1528612974278,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8296273097400564,
+              "p10": 0.5714285714285714
+            }
+          }
+        }
+      }
+    },
+    "n": {
+      "calibration": 25809,
+      "validation": 12796,
+      "test": 25480
+    }
+  },
+  "orb_v3_conservative_inf_omat": {
+    "results": {
+      "none": {
+        "quantiles": {
+          "structure": {
+            "pooled": 0.23095092403063924,
+            "0.0": 0.1344662374282839,
+            "25.0": 0.10419768284165325,
+            "50.0": 0.1364034902321194,
+            "75.0": 0.1788256212625008,
+            "100.0": 0.23986218674423357,
+            "125.0": 0.2870456108555306,
+            "150.0": 0.3278691945390779
+          },
+          "group_weighted": {
+            "pooled": 0.2213629626594141,
+            "0.0": 0.1335239413220215,
+            "25.0": 0.1027460018191666,
+            "50.0": 0.11221750407841331,
+            "75.0": 0.15801626142049466,
+            "100.0": 0.21707443066972587,
+            "125.0": 0.27466808937885645,
+            "150.0": 0.3266797679368896
+          },
+          "group_max": {
+            "pooled": 0.351299010098133,
+            "0.0": 0.13391332348470067,
+            "25.0": 0.10441470089827565,
+            "50.0": 0.11577641066580686,
+            "75.0": 0.16487472268553383,
+            "100.0": 0.22410193456732408,
+            "125.0": 0.28244308186940614,
+            "150.0": 0.3318098909988638
+          }
+        },
+        "variants": {
+          "structure|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9807692307692307,
+                "coverage_CI95": [
+                  0.9762742157223275,
+                  0.9853154048267942
+                ],
+                "group_simultaneous_coverage": 0.9793297839022862,
+                "median_halfwidth_meV": 230.95092403063924,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9881868131868132,
+                "coverage_CI95": [
+                  0.9844438353529164,
+                  0.9919491962771506
+                ],
+                "group_simultaneous_coverage": 0.9877857813968055,
+                "median_halfwidth_meV": 230.95092403063924,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9763736263736263,
+                "coverage_CI95": [
+                  0.9694456426697755,
+                  0.9823581533340247
+                ],
+                "group_simultaneous_coverage": 0.978703413717507,
+                "median_halfwidth_meV": 230.95092403063924,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9434065934065934,
+                "coverage_CI95": [
+                  0.933386810288242,
+                  0.9527455285756222
+                ],
+                "group_simultaneous_coverage": 0.9498903852176637,
+                "median_halfwidth_meV": 230.95092403063924,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.906043956043956,
+                "coverage_CI95": [
+                  0.8948802034674037,
+                  0.9171489739964188
+                ],
+                "group_simultaneous_coverage": 0.9069840275602882,
+                "median_halfwidth_meV": 230.95092403063924,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8233516483516483,
+                "coverage_CI95": [
+                  0.810166625025631,
+                  0.836726294655237
+                ],
+                "group_simultaneous_coverage": 0.8199185718759787,
+                "median_halfwidth_meV": 230.95092403063924,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.7071428571428572,
+                "coverage_CI95": [
+                  0.6912844181059212,
+                  0.7232414260666917
+                ],
+                "group_simultaneous_coverage": 0.6958972752896962,
+                "median_halfwidth_meV": 230.95092403063924,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8170999060444722,
+              "p10": 0.7142857142857143
+            }
+          },
+          "structure|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8942307692307693,
+                "coverage_CI95": [
+                  0.8833603944450938,
+                  0.9052100037267096
+                ],
+                "group_simultaneous_coverage": 0.8925775133103664,
+                "median_halfwidth_meV": 134.4662374282839,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8958791208791209,
+                "coverage_CI95": [
+                  0.8846973518284994,
+                  0.9064666593851933
+                ],
+                "group_simultaneous_coverage": 0.8919511431255872,
+                "median_halfwidth_meV": 104.19768284165325,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.914010989010989,
+                "coverage_CI95": [
+                  0.9025837079182341,
+                  0.9240374687915787
+                ],
+                "group_simultaneous_coverage": 0.922016911994989,
+                "median_halfwidth_meV": 136.4034902321194,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9076923076923077,
+                "coverage_CI95": [
+                  0.8954971460999044,
+                  0.9189066689430448
+                ],
+                "group_simultaneous_coverage": 0.914187284685249,
+                "median_halfwidth_meV": 178.8256212625008,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9156593406593406,
+                "coverage_CI95": [
+                  0.9050305665195372,
+                  0.9259158009841444
+                ],
+                "group_simultaneous_coverage": 0.9170059505167554,
+                "median_halfwidth_meV": 239.86218674423358,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9074175824175824,
+                "coverage_CI95": [
+                  0.8971114754068533,
+                  0.917800147239043
+                ],
+                "group_simultaneous_coverage": 0.9044785468211713,
+                "median_halfwidth_meV": 287.0456108555306,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8901098901098901,
+                "coverage_CI95": [
+                  0.8790374446264336,
+                  0.9010789337525129
+                ],
+                "group_simultaneous_coverage": 0.8856874412777952,
+                "median_halfwidth_meV": 327.8691945390779,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.810209834011901,
+              "p10": 0.7142857142857143
+            }
+          },
+          "group_weighted|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9788461538461538,
+                "coverage_CI95": [
+                  0.9739325653650122,
+                  0.9835581503264673
+                ],
+                "group_simultaneous_coverage": 0.977137488255559,
+                "median_halfwidth_meV": 221.3629626594141,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9873626373626374,
+                "coverage_CI95": [
+                  0.98329805547045,
+                  0.9914720362812615
+                ],
+                "group_simultaneous_coverage": 0.9868462261196367,
+                "median_halfwidth_meV": 221.3629626594141,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.970054945054945,
+                "coverage_CI95": [
+                  0.9624486270515884,
+                  0.9769895121108907
+                ],
+                "group_simultaneous_coverage": 0.9733792671468838,
+                "median_halfwidth_meV": 221.3629626594141,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9395604395604396,
+                "coverage_CI95": [
+                  0.929193651181081,
+                  0.9485347075313624
+                ],
+                "group_simultaneous_coverage": 0.9461321641089884,
+                "median_halfwidth_meV": 221.3629626594141,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8936813186813187,
+                "coverage_CI95": [
+                  0.8818187543940785,
+                  0.9050975743070089
+                ],
+                "group_simultaneous_coverage": 0.8938302536799249,
+                "median_halfwidth_meV": 221.3629626594141,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8024725274725275,
+                "coverage_CI95": [
+                  0.7885400443927696,
+                  0.8164854675075405
+                ],
+                "group_simultaneous_coverage": 0.7983088005010961,
+                "median_halfwidth_meV": 221.3629626594141,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.6791208791208792,
+                "coverage_CI95": [
+                  0.6628060901780067,
+                  0.6957270957519053
+                ],
+                "group_simultaneous_coverage": 0.6673974318822424,
+                "median_halfwidth_meV": 221.3629626594141,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7948637644848106,
+              "p10": 0.7142857142857143
+            }
+          },
+          "group_weighted|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8917582417582418,
+                "coverage_CI95": [
+                  0.8807682860262008,
+                  0.902520151373048
+                ],
+                "group_simultaneous_coverage": 0.8900720325712496,
+                "median_halfwidth_meV": 133.5239413220215,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8920329670329671,
+                "coverage_CI95": [
+                  0.880743794583719,
+                  0.9033150516863201
+                ],
+                "group_simultaneous_coverage": 0.888192922016912,
+                "median_halfwidth_meV": 102.7460018191666,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8837912087912088,
+                "coverage_CI95": [
+                  0.8711152083991882,
+                  0.8951397787116644
+                ],
+                "group_simultaneous_coverage": 0.8891324772940808,
+                "median_halfwidth_meV": 112.21750407841331,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8837912087912088,
+                "coverage_CI95": [
+                  0.8712934587638216,
+                  0.89486592935775
+                ],
+                "group_simultaneous_coverage": 0.8888192922016912,
+                "median_halfwidth_meV": 158.01626142049466,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8895604395604395,
+                "coverage_CI95": [
+                  0.8772691359413765,
+                  0.9011610280225041
+                ],
+                "group_simultaneous_coverage": 0.88975884747886,
+                "median_halfwidth_meV": 217.07443066972587,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8931318681318682,
+                "coverage_CI95": [
+                  0.8822173339564028,
+                  0.9039209959388848
+                ],
+                "group_simultaneous_coverage": 0.88975884747886,
+                "median_halfwidth_meV": 274.66808937885645,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8895604395604395,
+                "coverage_CI95": [
+                  0.8784851981716606,
+                  0.9004810449489318
+                ],
+                "group_simultaneous_coverage": 0.885061071093016,
+                "median_halfwidth_meV": 326.67976793688956,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7835891011587849,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_max|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9920329670329671,
+                "coverage_CI95": [
+                  0.9892347700641585,
+                  0.9950113968160945
+                ],
+                "group_simultaneous_coverage": 0.9912308174130912,
+                "median_halfwidth_meV": 351.299010098133,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9931318681318682,
+                "coverage_CI95": [
+                  0.9904186369619266,
+                  0.9958621545070904
+                ],
+                "group_simultaneous_coverage": 0.9924835577826495,
+                "median_halfwidth_meV": 351.299010098133,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9928571428571429,
+                "coverage_CI95": [
+                  0.9901960116653581,
+                  0.9955764751336244
+                ],
+                "group_simultaneous_coverage": 0.99217037269026,
+                "median_halfwidth_meV": 351.299010098133,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9818681318681318,
+                "coverage_CI95": [
+                  0.9763928646791267,
+                  0.9868503028965063
+                ],
+                "group_simultaneous_coverage": 0.9821484497337927,
+                "median_halfwidth_meV": 351.299010098133,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9692307692307692,
+                "coverage_CI95": [
+                  0.9624034156953173,
+                  0.9756485239237727
+                ],
+                "group_simultaneous_coverage": 0.9711869715001565,
+                "median_halfwidth_meV": 351.299010098133,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9585164835164836,
+                "coverage_CI95": [
+                  0.9506696328013432,
+                  0.966476144663504
+                ],
+                "group_simultaneous_coverage": 0.9586595678045725,
+                "median_halfwidth_meV": 351.299010098133,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.9153846153846154,
+                "coverage_CI95": [
+                  0.9051656708666002,
+                  0.9252416995953795
+                ],
+                "group_simultaneous_coverage": 0.9113686188537425,
+                "median_halfwidth_meV": 351.299010098133,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.9608518634512997,
+              "p10": 0.9714285714285714
+            }
+          },
+          "group_max|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8934065934065935,
+                "coverage_CI95": [
+                  0.8824936654050933,
+                  0.9044385394172673
+                ],
+                "group_simultaneous_coverage": 0.8919511431255872,
+                "median_halfwidth_meV": 133.91332348470067,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8961538461538462,
+                "coverage_CI95": [
+                  0.8848894522004253,
+                  0.9068103796297114
+                ],
+                "group_simultaneous_coverage": 0.8922643282179769,
+                "median_halfwidth_meV": 104.41470089827564,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8901098901098901,
+                "coverage_CI95": [
+                  0.8772411182186084,
+                  0.9011345833684882
+                ],
+                "group_simultaneous_coverage": 0.896022549326652,
+                "median_halfwidth_meV": 115.77641066580686,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8925824175824176,
+                "coverage_CI95": [
+                  0.8802406654165846,
+                  0.9037106011810502
+                ],
+                "group_simultaneous_coverage": 0.8985280300657689,
+                "median_halfwidth_meV": 164.8747226855338,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8983516483516484,
+                "coverage_CI95": [
+                  0.8871923719188936,
+                  0.9097663169704742
+                ],
+                "group_simultaneous_coverage": 0.8988412151581585,
+                "median_halfwidth_meV": 224.10193456732407,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9016483516483517,
+                "coverage_CI95": [
+                  0.8914207203853067,
+                  0.9124938050903125
+                ],
+                "group_simultaneous_coverage": 0.8985280300657689,
+                "median_halfwidth_meV": 282.4430818694061,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8953296703296704,
+                "coverage_CI95": [
+                  0.8844971562019984,
+                  0.9060522724666299
+                ],
+                "group_simultaneous_coverage": 0.8916379580331977,
+                "median_halfwidth_meV": 331.8098909988638,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7958033197619794,
+              "p10": 0.5714285714285714
+            }
+          }
+        }
+      },
+      "baseline": {
+        "quantiles": {
+          "structure": {
+            "pooled": 2.0877867536746253,
+            "0.0": 1.8074686487118998,
+            "25.0": 1.3103721360682856,
+            "50.0": 1.4385869664161592,
+            "75.0": 1.8446550188495274,
+            "100.0": 2.247147354668773,
+            "125.0": 2.4216423729066237,
+            "150.0": 2.6096558501445672
+          },
+          "group_weighted": {
+            "pooled": 2.000616079886879,
+            "0.0": 1.781104878889553,
+            "25.0": 1.294598594575345,
+            "50.0": 1.2496541195575115,
+            "75.0": 1.637568301179704,
+            "100.0": 2.1059446951290215,
+            "125.0": 2.3306217840900265,
+            "150.0": 2.600272786797486
+          },
+          "group_max": {
+            "pooled": 3.0058763634518626,
+            "0.0": 1.799267460938866,
+            "25.0": 1.3172063721927554,
+            "50.0": 1.3221254492990262,
+            "75.0": 1.6932216112248237,
+            "100.0": 2.14859252801438,
+            "125.0": 2.4216423729066237,
+            "150.0": 2.6815561289732672
+          }
+        },
+        "variants": {
+          "structure|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9321428571428572,
+                "coverage_CI95": [
+                  0.9232250699976843,
+                  0.9408691226705479
+                ],
+                "group_simultaneous_coverage": 0.9285937989351707,
+                "median_halfwidth_meV": 153.01520652923745,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9686813186813187,
+                "coverage_CI95": [
+                  0.9626400425705552,
+                  0.9744988365669741
+                ],
+                "group_simultaneous_coverage": 0.966176010021923,
+                "median_halfwidth_meV": 153.02024773015017,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9601648351648352,
+                "coverage_CI95": [
+                  0.9521132136361629,
+                  0.9675914821730784
+                ],
+                "group_simultaneous_coverage": 0.9633573441904165,
+                "median_halfwidth_meV": 172.7663883056392,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9354395604395604,
+                "coverage_CI95": [
+                  0.9252384253991599,
+                  0.9447050603702832
+                ],
+                "group_simultaneous_coverage": 0.9389289069840275,
+                "median_halfwidth_meV": 207.7710317524803,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8961538461538462,
+                "coverage_CI95": [
+                  0.8858558586402692,
+                  0.9068031483619007
+                ],
+                "group_simultaneous_coverage": 0.8950829940494832,
+                "median_halfwidth_meV": 239.7994405965817,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.843956043956044,
+                "coverage_CI95": [
+                  0.8314451188832352,
+                  0.856521248511425
+                ],
+                "group_simultaneous_coverage": 0.8405887879736924,
+                "median_halfwidth_meV": 267.3069155783795,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.792032967032967,
+                "coverage_CI95": [
+                  0.7783887021081272,
+                  0.8067752749725967
+                ],
+                "group_simultaneous_coverage": 0.7873473222674601,
+                "median_halfwidth_meV": 302.1536381763411,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8161603507673034,
+              "p10": 0.6476190476190488
+            }
+          },
+          "structure|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.893956043956044,
+                "coverage_CI95": [
+                  0.8830915026313242,
+                  0.9055728585236446
+                ],
+                "group_simultaneous_coverage": 0.8916379580331977,
+                "median_halfwidth_meV": 132.47051600983363,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8936813186813187,
+                "coverage_CI95": [
+                  0.8824799606715379,
+                  0.9043575429358515
+                ],
+                "group_simultaneous_coverage": 0.8900720325712496,
+                "median_halfwidth_meV": 96.0411634602719,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9101648351648352,
+                "coverage_CI95": [
+                  0.8984198966872812,
+                  0.9205615153903636
+                ],
+                "group_simultaneous_coverage": 0.9129345443156905,
+                "median_halfwidth_meV": 119.04447329874178,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9137362637362637,
+                "coverage_CI95": [
+                  0.9024127118545486,
+                  0.9242795373731483
+                ],
+                "group_simultaneous_coverage": 0.9176323207015346,
+                "median_halfwidth_meV": 183.57520269691682,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9134615384615384,
+                "coverage_CI95": [
+                  0.9031515064191741,
+                  0.9237407852255071
+                ],
+                "group_simultaneous_coverage": 0.9129345443156905,
+                "median_halfwidth_meV": 258.10331330018596,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8986263736263737,
+                "coverage_CI95": [
+                  0.8874766445002057,
+                  0.9087977393787963
+                ],
+                "group_simultaneous_coverage": 0.8953961791418729,
+                "median_halfwidth_meV": 310.05166221897605,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.887087912087912,
+                "coverage_CI95": [
+                  0.8760298793183671,
+                  0.8984064750391398
+                ],
+                "group_simultaneous_coverage": 0.8809896648919512,
+                "median_halfwidth_meV": 377.6808182739534,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8045725023488882,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9236263736263737,
+                "coverage_CI95": [
+                  0.9142560344676292,
+                  0.9326986634025362
+                ],
+                "group_simultaneous_coverage": 0.9213905418102099,
+                "median_halfwidth_meV": 146.62641292785628,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9642857142857143,
+                "coverage_CI95": [
+                  0.9575956050575608,
+                  0.9704034950670672
+                ],
+                "group_simultaneous_coverage": 0.9617914187284685,
+                "median_halfwidth_meV": 146.631243645165,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9565934065934066,
+                "coverage_CI95": [
+                  0.9476161849871066,
+                  0.964315623882737
+                ],
+                "group_simultaneous_coverage": 0.9599123081741309,
+                "median_halfwidth_meV": 165.55293010643797,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9280219780219781,
+                "coverage_CI95": [
+                  0.9178254976664915,
+                  0.938176973559563
+                ],
+                "group_simultaneous_coverage": 0.931412464766677,
+                "median_halfwidth_meV": 199.09603618621298,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8829670329670329,
+                "coverage_CI95": [
+                  0.8723479420454312,
+                  0.8940673984382184
+                ],
+                "group_simultaneous_coverage": 0.8819292201691199,
+                "median_halfwidth_meV": 229.7871734079249,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8313186813186814,
+                "coverage_CI95": [
+                  0.8188760577125784,
+                  0.844239044511386
+                ],
+                "group_simultaneous_coverage": 0.8280613842781084,
+                "median_halfwidth_meV": 256.14613783224246,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.7692307692307693,
+                "coverage_CI95": [
+                  0.7542445960343628,
+                  0.7843825992349404
+                ],
+                "group_simultaneous_coverage": 0.7647979956154087,
+                "median_halfwidth_meV": 289.5379166804112,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7992483557782649,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_weighted|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8898351648351648,
+                "coverage_CI95": [
+                  0.8790517129630399,
+                  0.9010388386101161
+                ],
+                "group_simultaneous_coverage": 0.8872533667397432,
+                "median_halfwidth_meV": 130.53829870978828,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.890934065934066,
+                "coverage_CI95": [
+                  0.8792895436806907,
+                  0.9018798524803407
+                ],
+                "group_simultaneous_coverage": 0.8875665518321328,
+                "median_halfwidth_meV": 94.88507257954217,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8846153846153846,
+                "coverage_CI95": [
+                  0.8718709127589407,
+                  0.8968280801800427
+                ],
+                "group_simultaneous_coverage": 0.8885061071093016,
+                "median_halfwidth_meV": 103.41009611600484,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8873626373626373,
+                "coverage_CI95": [
+                  0.8749647906793139,
+                  0.8988544512430009
+                ],
+                "group_simultaneous_coverage": 0.8894456623864704,
+                "median_halfwidth_meV": 162.96647868965678,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.8983516483516484,
+                "coverage_CI95": [
+                  0.8880225858661212,
+                  0.9088390706375193
+                ],
+                "group_simultaneous_coverage": 0.8966489195114312,
+                "median_halfwidth_meV": 241.88502917285072,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8857142857142857,
+                "coverage_CI95": [
+                  0.8741059656490767,
+                  0.8966113566062749
+                ],
+                "group_simultaneous_coverage": 0.8819292201691199,
+                "median_halfwidth_meV": 298.3979658786436,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8862637362637362,
+                "coverage_CI95": [
+                  0.8748962983069932,
+                  0.8977754130972436
+                ],
+                "group_simultaneous_coverage": 0.8800501096147824,
+                "median_halfwidth_meV": 376.3228602724623,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7848418415283432,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_max|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9785714285714285,
+                "coverage_CI95": [
+                  0.9736479113426891,
+                  0.9835673841626663
+                ],
+                "group_simultaneous_coverage": 0.977137488255559,
+                "median_halfwidth_meV": 220.30257244683182,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9881868131868132,
+                "coverage_CI95": [
+                  0.9843010871706297,
+                  0.9920199226169177
+                ],
+                "group_simultaneous_coverage": 0.9877857813968055,
+                "median_halfwidth_meV": 220.30983048055595,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9837912087912087,
+                "coverage_CI95": [
+                  0.978264749377675,
+                  0.9888865681456046
+                ],
+                "group_simultaneous_coverage": 0.9852803006576887,
+                "median_halfwidth_meV": 248.73919814504228,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9728021978021978,
+                "coverage_CI95": [
+                  0.9657988677444376,
+                  0.9793418030086241
+                ],
+                "group_simultaneous_coverage": 0.9752583777012214,
+                "median_halfwidth_meV": 299.1368885043317,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9681318681318681,
+                "coverage_CI95": [
+                  0.9610584279042838,
+                  0.9747187774219049
+                ],
+                "group_simultaneous_coverage": 0.969307860945819,
+                "median_halfwidth_meV": 345.2495659288867,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9472527472527472,
+                "coverage_CI95": [
+                  0.9390620400204337,
+                  0.9552472520238986
+                ],
+                "group_simultaneous_coverage": 0.9445662386470404,
+                "median_halfwidth_meV": 384.85326047312157,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.9321428571428572,
+                "coverage_CI95": [
+                  0.9233659710616111,
+                  0.9405291171323397
+                ],
+                "group_simultaneous_coverage": 0.9276542436580019,
+                "median_halfwidth_meV": 435.0235853957313,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.9467585342937677,
+              "p10": 0.9285714285714286
+            }
+          },
+          "group_max|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8925824175824176,
+                "coverage_CI95": [
+                  0.8815965773837835,
+                  0.9039261114496059
+                ],
+                "group_simultaneous_coverage": 0.8903852176636392,
+                "median_halfwidth_meV": 131.86944579101598,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8953296703296704,
+                "coverage_CI95": [
+                  0.8845730600615926,
+                  0.9062508613561191
+                ],
+                "group_simultaneous_coverage": 0.8916379580331977,
+                "median_halfwidth_meV": 96.54206543360422,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8947802197802198,
+                "coverage_CI95": [
+                  0.8824639673347215,
+                  0.9060167756217278
+                ],
+                "group_simultaneous_coverage": 0.8982148449733792,
+                "median_halfwidth_meV": 109.40716927163797,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8961538461538462,
+                "coverage_CI95": [
+                  0.8843083068834747,
+                  0.9073581146364933
+                ],
+                "group_simultaneous_coverage": 0.8994675853429377,
+                "median_halfwidth_meV": 168.50494933478535,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9032967032967033,
+                "coverage_CI95": [
+                  0.8931915536273272,
+                  0.9141777891300036
+                ],
+                "group_simultaneous_coverage": 0.902286251174444,
+                "median_halfwidth_meV": 246.78348273884137,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8986263736263737,
+                "coverage_CI95": [
+                  0.8874766445002057,
+                  0.9087977393787963
+                ],
+                "group_simultaneous_coverage": 0.8953961791418729,
+                "median_halfwidth_meV": 310.05166221897605,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8978021978021978,
+                "coverage_CI95": [
+                  0.8876581228317997,
+                  0.9087679854067128
+                ],
+                "group_simultaneous_coverage": 0.8922643282179769,
+                "median_halfwidth_meV": 388.0865413660019,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7989351706858754,
+              "p10": 0.5714285714285714
+            }
+          }
+        }
+      },
+      "C": {
+        "quantiles": {
+          "structure": {
+            "pooled": 2.057334110015864,
+            "0.0": 2.068574754291871,
+            "25.0": 1.534401611952157,
+            "50.0": 1.5621844354809036,
+            "75.0": 1.793700519267594,
+            "100.0": 2.099198697518074,
+            "125.0": 2.2730059477509474,
+            "150.0": 2.484758601520055
+          },
+          "group_weighted": {
+            "pooled": 1.991232540418885,
+            "0.0": 2.054437137232451,
+            "25.0": 1.4973467591757716,
+            "50.0": 1.3478202819098666,
+            "75.0": 1.6622649027359189,
+            "100.0": 2.0066819131589573,
+            "125.0": 2.2072523925468315,
+            "150.0": 2.4844241685525628
+          },
+          "group_max": {
+            "pooled": 2.9349010570799448,
+            "0.0": 2.0647555025633206,
+            "25.0": 1.5359480261033984,
+            "50.0": 1.4057242328376374,
+            "75.0": 1.688590916489243,
+            "100.0": 2.027997953562532,
+            "125.0": 2.273823492492785,
+            "150.0": 2.54488730154158
+          }
+        },
+        "variants": {
+          "structure|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8895604395604395,
+                "coverage_CI95": [
+                  0.878394601589434,
+                  0.9002254235814787
+                ],
+                "group_simultaneous_coverage": 0.8885061071093016,
+                "median_halfwidth_meV": 133.06825552948436,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9519230769230769,
+                "coverage_CI95": [
+                  0.944171977124183,
+                  0.9589314935371593
+                ],
+                "group_simultaneous_coverage": 0.9498903852176637,
+                "median_halfwidth_meV": 133.06825552948436,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9516483516483516,
+                "coverage_CI95": [
+                  0.9425450359803916,
+                  0.9597136077225753
+                ],
+                "group_simultaneous_coverage": 0.9552145317882869,
+                "median_halfwidth_meV": 152.617614762125,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9412087912087912,
+                "coverage_CI95": [
+                  0.9316052968094242,
+                  0.9502900823937324
+                ],
+                "group_simultaneous_coverage": 0.9451926088318197,
+                "median_halfwidth_meV": 229.66221367626045,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9126373626373626,
+                "coverage_CI95": [
+                  0.9027738505747127,
+                  0.9234599402156228
+                ],
+                "group_simultaneous_coverage": 0.9129345443156905,
+                "median_halfwidth_meV": 267.0503060861376,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8700549450549451,
+                "coverage_CI95": [
+                  0.8591702147016012,
+                  0.8816118480148625
+                ],
+                "group_simultaneous_coverage": 0.8650172251800814,
+                "median_halfwidth_meV": 295.1085779769305,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8195054945054945,
+                "coverage_CI95": [
+                  0.8065643583109716,
+                  0.8327426557984744
+                ],
+                "group_simultaneous_coverage": 0.8114625743814594,
+                "median_halfwidth_meV": 313.4515966983396,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8239899780770436,
+              "p10": 0.7142857142857143
+            }
+          },
+          "structure|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8936813186813187,
+                "coverage_CI95": [
+                  0.8826868550693691,
+                  0.9046604683324301
+                ],
+                "group_simultaneous_coverage": 0.8922643282179769,
+                "median_halfwidth_meV": 133.79529977453615,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8931318681318682,
+                "coverage_CI95": [
+                  0.8822021826087042,
+                  0.9039713961564922
+                ],
+                "group_simultaneous_coverage": 0.8894456623864704,
+                "median_halfwidth_meV": 99.2450107107435,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9137362637362637,
+                "coverage_CI95": [
+                  0.901952898063783,
+                  0.923927122138628
+                ],
+                "group_simultaneous_coverage": 0.918885061071093,
+                "median_halfwidth_meV": 115.88631190282157,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9164835164835164,
+                "coverage_CI95": [
+                  0.9056851366561487,
+                  0.9267702186200543
+                ],
+                "group_simultaneous_coverage": 0.9201378014406514,
+                "median_halfwidth_meV": 200.2325387605988,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9186813186813186,
+                "coverage_CI95": [
+                  0.909113923988738,
+                  0.9286495352651722
+                ],
+                "group_simultaneous_coverage": 0.9191982461634827,
+                "median_halfwidth_meV": 272.4844992257968,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9082417582417582,
+                "coverage_CI95": [
+                  0.8991251450797579,
+                  0.9184193843595269
+                ],
+                "group_simultaneous_coverage": 0.9060444722831194,
+                "median_halfwidth_meV": 326.04502579734844,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8975274725274726,
+                "coverage_CI95": [
+                  0.8870241771362917,
+                  0.9075655664420781
+                ],
+                "group_simultaneous_coverage": 0.892890698402756,
+                "median_halfwidth_meV": 378.5731968690243,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8205449420607579,
+              "p10": 0.6476190476190488
+            }
+          },
+          "group_weighted|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8755494505494505,
+                "coverage_CI95": [
+                  0.8643316759811656,
+                  0.8870369991035194
+                ],
+                "group_simultaneous_coverage": 0.8734732226746007,
+                "median_halfwidth_meV": 128.79280969343446,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9489010989010989,
+                "coverage_CI95": [
+                  0.9411123153244939,
+                  0.9562696694804526
+                ],
+                "group_simultaneous_coverage": 0.9470717193861572,
+                "median_halfwidth_meV": 128.79280969343446,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9472527472527472,
+                "coverage_CI95": [
+                  0.9374303976569218,
+                  0.9558916181178817
+                ],
+                "group_simultaneous_coverage": 0.9514563106796117,
+                "median_halfwidth_meV": 147.71405348114,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9362637362637363,
+                "coverage_CI95": [
+                  0.9267227547200855,
+                  0.9458232439218307
+                ],
+                "group_simultaneous_coverage": 0.9395552771688067,
+                "median_halfwidth_meV": 222.28323097859814,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.904945054945055,
+                "coverage_CI95": [
+                  0.8948512758602606,
+                  0.9152728269810804
+                ],
+                "group_simultaneous_coverage": 0.9051049170059505,
+                "median_halfwidth_meV": 258.47005443536847,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8574175824175824,
+                "coverage_CI95": [
+                  0.8465123033848434,
+                  0.8693755296904956
+                ],
+                "group_simultaneous_coverage": 0.8518634512997182,
+                "median_halfwidth_meV": 285.626821897138,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8035714285714286,
+                "coverage_CI95": [
+                  0.7899474133139652,
+                  0.8178841941624413
+                ],
+                "group_simultaneous_coverage": 0.7970560601315377,
+                "median_halfwidth_meV": 303.3804845568704,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8077043532727842,
+              "p10": 0.7142857142857143
+            }
+          },
+          "group_weighted|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8895604395604395,
+                "coverage_CI95": [
+                  0.878394601589434,
+                  0.9002254235814787
+                ],
+                "group_simultaneous_coverage": 0.8885061071093016,
+                "median_halfwidth_meV": 132.88087949137346,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8873626373626373,
+                "coverage_CI95": [
+                  0.8756518639490036,
+                  0.8979282668773562
+                ],
+                "group_simultaneous_coverage": 0.8838083307234575,
+                "median_halfwidth_meV": 96.84830489915441,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8876373626373626,
+                "coverage_CI95": [
+                  0.875063644552274,
+                  0.8988253238032611
+                ],
+                "group_simultaneous_coverage": 0.8925775133103664,
+                "median_halfwidth_meV": 99.98430276913679,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.8986263736263737,
+                "coverage_CI95": [
+                  0.8864238678245697,
+                  0.90966728983543
+                ],
+                "group_simultaneous_coverage": 0.9019730660820545,
+                "median_halfwidth_meV": 185.5602526688002,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9068681318681319,
+                "coverage_CI95": [
+                  0.896607377132511,
+                  0.9173200800104545
+                ],
+                "group_simultaneous_coverage": 0.9072972126526777,
+                "median_halfwidth_meV": 260.4754456350717,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.8986263736263737,
+                "coverage_CI95": [
+                  0.888369285649341,
+                  0.9096305671096951
+                ],
+                "group_simultaneous_coverage": 0.8957093642342624,
+                "median_halfwidth_meV": 316.6131896756674,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.8975274725274726,
+                "coverage_CI95": [
+                  0.8870241771362917,
+                  0.9075655664420781
+                ],
+                "group_simultaneous_coverage": 0.892890698402756,
+                "median_halfwidth_meV": 378.5222432844127,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.7998747259630442,
+              "p10": 0.5714285714285714
+            }
+          },
+          "group_max|pooled": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.9637362637362638,
+                "coverage_CI95": [
+                  0.9575519458701724,
+                  0.9697890896653937
+                ],
+                "group_simultaneous_coverage": 0.9608518634512997,
+                "median_halfwidth_meV": 189.82923673698116,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.9824175824175824,
+                "coverage_CI95": [
+                  0.9781701615532286,
+                  0.9867418809443154
+                ],
+                "group_simultaneous_coverage": 0.9812088944566238,
+                "median_halfwidth_meV": 189.82923673698116,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.9813186813186813,
+                "coverage_CI95": [
+                  0.9757620378571907,
+                  0.9864005990756709
+                ],
+                "group_simultaneous_coverage": 0.9824616348261823,
+                "median_halfwidth_meV": 217.7174804586925,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9804945054945055,
+                "coverage_CI95": [
+                  0.9748217680394664,
+                  0.9859203507627153
+                ],
+                "group_simultaneous_coverage": 0.981835264641403,
+                "median_halfwidth_meV": 327.6258680631021,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9763736263736263,
+                "coverage_CI95": [
+                  0.9699771913503242,
+                  0.9823332016314169
+                ],
+                "group_simultaneous_coverage": 0.9774506733479487,
+                "median_halfwidth_meV": 380.96205269239647,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9629120879120879,
+                "coverage_CI95": [
+                  0.955812629114011,
+                  0.9699329668961687
+                ],
+                "group_simultaneous_coverage": 0.9617914187284685,
+                "median_halfwidth_meV": 420.98873160236195,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.9489010989010989,
+                "coverage_CI95": [
+                  0.9413494350877457,
+                  0.9568453089614205
+                ],
+                "group_simultaneous_coverage": 0.946445349201378,
+                "median_halfwidth_meV": 447.15606376946704,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.954274976511118,
+              "p10": 1.0
+            }
+          },
+          "group_max|mondrian": {
+            "by_pressure": {
+              "0.0": {
+                "coverage": 0.8920329670329671,
+                "coverage_CI95": [
+                  0.8809111316815371,
+                  0.9028525591948663
+                ],
+                "group_simultaneous_coverage": 0.8903852176636392,
+                "median_halfwidth_meV": 133.54827078567527,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "25.0": {
+                "coverage": 0.8936813186813187,
+                "coverage_CI95": [
+                  0.8827674643744013,
+                  0.9048544892438902
+                ],
+                "group_simultaneous_coverage": 0.8900720325712496,
+                "median_halfwidth_meV": 99.34503269182571,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "50.0": {
+                "coverage": 0.8947802197802198,
+                "coverage_CI95": [
+                  0.8825418092593789,
+                  0.9057951112331777
+                ],
+                "group_simultaneous_coverage": 0.8994675853429377,
+                "median_halfwidth_meV": 104.27974648577812,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "75.0": {
+                "coverage": 0.9043956043956044,
+                "coverage_CI95": [
+                  0.892550904626404,
+                  0.9156128197068963
+                ],
+                "group_simultaneous_coverage": 0.9076103977450674,
+                "median_halfwidth_meV": 188.4990512656958,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "100.0": {
+                "coverage": 0.9096153846153846,
+                "coverage_CI95": [
+                  0.8998024862186712,
+                  0.9204337447772585
+                ],
+                "group_simultaneous_coverage": 0.9098026933917945,
+                "median_halfwidth_meV": 263.24235407576015,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "125.0": {
+                "coverage": 0.9082417582417582,
+                "coverage_CI95": [
+                  0.8991251450797579,
+                  0.9184193843595269
+                ],
+                "group_simultaneous_coverage": 0.9060444722831194,
+                "median_halfwidth_meV": 326.1622962324332,
+                "n_test": 3640,
+                "n_groups": 3193
+              },
+              "150.0": {
+                "coverage": 0.9046703296703297,
+                "coverage_CI95": [
+                  0.8948435295385904,
+                  0.9146609221554063
+                ],
+                "group_simultaneous_coverage": 0.900720325712496,
+                "median_halfwidth_meV": 387.7342937163405,
+                "n_test": 3640,
+                "n_groups": 3193
+              }
+            },
+            "per_chemsys": {
+              "n_groups": 3193,
+              "share_ge_0p8": 0.8127153147510179,
+              "p10": 0.5714285714285714
+            }
+          }
+        }
+      }
+    },
+    "n": {
+      "calibration": 25809,
+      "validation": 12796,
+      "test": 25480
+    }
+  }
+}

@@ -1,0 +1,6 @@
+H1-N positive_established {'delta_B150_minus_B25': 0.2528, 'trend': 1.0, 'decision_lo': 0.1648, 'decision_hi': 0.3399, 'ci95': [0.17734626060121658, 0.32849183199051835], 'p_one_sided_lt0': 1.0, 'p_one_sided_gt0': 0.0, 'verdict': 'positive_established'}
+H1-L positive_established {'delta_B150_minus_B25': 0.3121, 'trend': 1.0, 'decision_lo': 0.2547, 'decision_hi': 0.3713, 'ci95': [0.26204924528445145, 0.3623540505635833], 'p_one_sided_lt0': 1.0, 'p_one_sided_gt0': 0.0, 'verdict': 'positive_established'}
+H3 inconclusive {'delta_L_minus_delta_N': 0.0593, 'decision_lo': -0.0479, 'decision_hi': 0.1654, 'ci95': [-0.032068844217062686, 0.14692006589437573], 'p_one_sided_lt0': 0.8915, 'p_one_sided_gt0': 0.1085, 'verdict': 'inconclusive'}
+H2-N positive_established {'mean_gap_lookup_minus_u': 0.2686, 'decision_lo': 0.2038, 'decision_hi': 0.3263, 'ci95': [0.2167251369178975, 0.317760049244313], 'p_one_sided_lt0': 1.0, 'p_one_sided_gt0': 0.0, 'verdict': 'positive_established'}
+H2-L negative_established {'mean_gap_lookup_minus_u': -0.1692, 'decision_lo': -0.2151, 'decision_hi': -0.128, 'ci95': [-0.2067975564389121, -0.1335393522301767], 'p_one_sided_lt0': 0.0, 'p_one_sided_gt0': 1.0, 'verdict': 'negative_established'}
+written <repo>/research/results/E010_confirmation.json

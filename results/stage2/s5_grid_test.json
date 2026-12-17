@@ -1,0 +1,16 @@
+{
+  "mace_mp_0_medium": {
+    "n_cells": 108,
+    "frac_same": 1.0,
+    "robust": true,
+    "primary_sign": 1.0,
+    "primary_significant": true
+  },
+  "orb_v3_conservative_inf_omat": {
+    "n_cells": 108,
+    "frac_same": 0.6666666666666666,
+    "robust": false,
+    "primary_sign": 1.0,
+    "primary_significant": true
+  }
+}

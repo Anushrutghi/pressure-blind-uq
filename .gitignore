@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+data/
+results/latent*/
+results/singlepoints/
+kaggle_outputs/
+*.npz
+paper/*.html

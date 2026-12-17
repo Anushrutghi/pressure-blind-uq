@@ -1,0 +1,1012 @@
+{
+  "analysis_label": "exploratory",
+  "note": "Normalised split conformal, scale fitted on calibration P \u2264 75, quantile on validation P \u2264 75; evaluated on validation. Target 90%. Grouped bootstrap (chemsys, 300) on unseen pressures.",
+  "mace_mp_0_medium": {
+    "P_fit": 75.0,
+    "coefficients": {
+      "lin_P": [
+        -4.279410061237335,
+        0.027481139016062812
+      ],
+      "feat": [
+        -4.090566988604251,
+        0.34838102498294576,
+        4.051386963524939,
+        0.012879445736434902
+      ],
+      "feat_noP": [
+        -3.804976406010242,
+        0.5034257016091077,
+        6.3003998363722795
+      ],
+      "dev": [
+        -1.5679675297087607,
+        0.6450798210309575
+      ],
+      "dev_feat": [
+        -2.378207962874396,
+        0.48710169795328173,
+        0.43220474537706155,
+        4.477461480617055
+      ]
+    },
+    "results": {
+      "const": {
+        "q": 0.2506485386680488,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9879649890590809,
+            "median_halfwidth_meV": 250.64853866804881,
+            "interval_score_meV": 264.29215450987886,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9852297592997812,
+            "median_halfwidth_meV": 250.64853866804881,
+            "interval_score_meV": 265.157632262734,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9173960612691466,
+            "median_halfwidth_meV": 250.64853866804881,
+            "interval_score_meV": 336.4416232062482,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.7100656455142232,
+            "median_halfwidth_meV": 250.64853866804881,
+            "interval_score_meV": 1083.4922073820373,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.5519693654266958,
+            "median_halfwidth_meV": 250.64853866804881,
+            "interval_score_meV": 3389.612263757083,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.41575492341356673,
+            "median_halfwidth_meV": 250.64853866804881,
+            "interval_score_meV": 8793.023369635244,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.3096280087527352,
+            "median_halfwidth_meV": 250.64853866804881,
+            "interval_score_meV": 18069.022807168658,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.4257840991976659,
+          "coverage_CI95": [
+            0.4036355338710213,
+            0.4527665988454129
+          ],
+          "interval_score_meV": 10083.886146853662,
+          "interval_score_CI95": [
+            8214.221414909684,
+            12050.791686394561
+          ]
+        }
+      },
+      "iso_u": {
+        "q": 2.271008972138958,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.899343544857768,
+            "median_halfwidth_meV": 52.136886279919445,
+            "interval_score_meV": 131.9728179737681,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9299781181619255,
+            "median_halfwidth_meV": 117.84142318901658,
+            "interval_score_meV": 198.47384727298007,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9206783369803063,
+            "median_halfwidth_meV": 216.8061568796192,
+            "interval_score_meV": 338.8150867291839,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.850656455142232,
+            "median_halfwidth_meV": 311.1033127599505,
+            "interval_score_meV": 708.3230447456051,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.7450765864332604,
+            "median_halfwidth_meV": 473.7991147033818,
+            "interval_score_meV": 2374.9903687373744,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.6701312910284464,
+            "median_halfwidth_meV": 605.7829490195845,
+            "interval_score_meV": 7047.038135222123,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.6061269146608315,
+            "median_halfwidth_meV": 829.6285562890615,
+            "interval_score_meV": 15551.321677786942,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.6737782640408461,
+          "coverage_CI95": [
+            0.6513965713881711,
+            0.6977207207207208
+          ],
+          "interval_score_meV": 8324.450060582145,
+          "interval_score_CI95": [
+            6573.573783807304,
+            10264.619825965958
+          ]
+        }
+      },
+      "nearest_bin": {
+        "q": 2.806851530820896,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9403719912472648,
+            "median_halfwidth_meV": 64.4385384920763,
+            "interval_score_meV": 138.54208609175905,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9606126914660832,
+            "median_halfwidth_meV": 145.64600278116626,
+            "interval_score_meV": 220.69415566454697,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9474835886214442,
+            "median_halfwidth_meV": 267.9613778697653,
+            "interval_score_meV": 372.483199679151,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.900984682713348,
+            "median_halfwidth_meV": 384.5078642913827,
+            "interval_score_meV": 691.6298923639084,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.8036105032822757,
+            "median_halfwidth_meV": 585.5915968285308,
+            "interval_score_meV": 2188.176686089045,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.725929978118162,
+            "median_halfwidth_meV": 748.7169001359532,
+            "interval_score_meV": 6688.610983502955,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.6673960612691466,
+            "median_halfwidth_meV": 1025.37868048995,
+            "interval_score_meV": 15021.779042231336,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.7323121808898614,
+          "coverage_CI95": [
+            0.7110762181514853,
+            0.754129820936639
+          ],
+          "interval_score_meV": 7966.188903941113,
+          "interval_score_CI95": [
+            6254.531205632221,
+            9871.574229083177
+          ]
+        }
+      },
+      "lin_P": {
+        "q": 4.497253618541518,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.887855579868709,
+            "median_halfwidth_meV": 62.29069901925792,
+            "interval_score_meV": 139.97159220550418,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9212253829321663,
+            "median_halfwidth_meV": 123.82144852016837,
+            "interval_score_meV": 183.32454979617202,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.912472647702407,
+            "median_halfwidth_meV": 246.13226942424762,
+            "interval_score_meV": 335.7503574546307,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8785557986870897,
+            "median_halfwidth_meV": 489.2617133457521,
+            "interval_score_meV": 884.8155064760568,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.8889496717724289,
+            "median_halfwidth_meV": 972.5544103013044,
+            "interval_score_meV": 2437.555235385012,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.9053610503282276,
+            "median_halfwidth_meV": 1933.2436101087167,
+            "interval_score_meV": 6497.290837008195,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.9217724288840262,
+            "median_halfwidth_meV": 3842.9015553672734,
+            "interval_score_meV": 13976.656021432564,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.9053610503282276,
+          "coverage_CI95": [
+            0.8872522413587646,
+            0.9213098439763845
+          ],
+          "interval_score_meV": 7637.16736460859,
+          "interval_score_CI95": [
+            6009.344946853874,
+            9441.412463921246
+          ]
+        }
+      },
+      "feat": {
+        "q": 4.042761996065842,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.8796498905908097,
+            "median_halfwidth_meV": 49.39206126062914,
+            "interval_score_meV": 130.5624069853964,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9201312910284464,
+            "median_halfwidth_meV": 114.07707708407537,
+            "interval_score_meV": 183.77124938756242,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9212253829321663,
+            "median_halfwidth_meV": 222.4997480222377,
+            "interval_score_meV": 310.9326653223122,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8791028446389497,
+            "median_halfwidth_meV": 397.41516368303945,
+            "interval_score_meV": 761.1327650837949,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.8517505470459519,
+            "median_halfwidth_meV": 667.0846483935761,
+            "interval_score_meV": 2215.4135784041955,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.8331509846827133,
+            "median_halfwidth_meV": 1087.0739552197465,
+            "interval_score_meV": 6139.926978589311,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.8309628008752735,
+            "median_halfwidth_meV": 1724.4057456702335,
+            "interval_score_meV": 13259.086498112343,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.8386214442013129,
+          "coverage_CI95": [
+            0.8186878828984582,
+            0.8574340537542467
+          ],
+          "interval_score_meV": 7204.809018368615,
+          "interval_score_CI95": [
+            5618.31706383098,
+            8970.99137321038
+          ]
+        }
+      },
+      "feat_noP": {
+        "q": 4.1787680702896415,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9201312910284464,
+            "median_halfwidth_meV": 59.24044408872614,
+            "interval_score_meV": 139.87882306554283,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9343544857768052,
+            "median_halfwidth_meV": 127.84365067358911,
+            "interval_score_meV": 208.9528514877033,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.925054704595186,
+            "median_halfwidth_meV": 215.80716465848676,
+            "interval_score_meV": 328.1755079124268,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8205689277899344,
+            "median_halfwidth_meV": 317.0307745970182,
+            "interval_score_meV": 774.2200125385717,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.7275711159737418,
+            "median_halfwidth_meV": 425.10791075300733,
+            "interval_score_meV": 2449.0239747777205,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.6449671772428884,
+            "median_halfwidth_meV": 546.0187254685105,
+            "interval_score_meV": 7012.869242389816,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.587527352297593,
+            "median_halfwidth_meV": 670.1887602182472,
+            "interval_score_meV": 15289.885342996296,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.6533552151714077,
+          "coverage_CI95": [
+            0.6309899879895392,
+            0.6781765633571036
+          ],
+          "interval_score_meV": 8250.592853387945,
+          "interval_score_CI95": [
+            6563.306109006472,
+            10132.386380981316
+          ]
+        }
+      },
+      "dev": {
+        "q": 3.6732353607532366,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9272428884026258,
+            "median_halfwidth_meV": 135.8734951622963,
+            "interval_score_meV": 168.46133391315723,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9349015317286652,
+            "median_halfwidth_meV": 131.0715076423004,
+            "interval_score_meV": 159.36152763478188,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9108315098468271,
+            "median_halfwidth_meV": 152.0504809127756,
+            "interval_score_meV": 210.227703558912,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8276805251641138,
+            "median_halfwidth_meV": 232.16893882395178,
+            "interval_score_meV": 446.91066199599686,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.6903719912472648,
+            "median_halfwidth_meV": 334.13824424407255,
+            "interval_score_meV": 1647.9816027590564,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.5809628008752735,
+            "median_halfwidth_meV": 445.6322607253832,
+            "interval_score_meV": 5313.743593988876,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.4912472647702407,
+            "median_halfwidth_meV": 565.1337039220192,
+            "interval_score_meV": 12421.161526030073,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.587527352297593,
+          "coverage_CI95": [
+            0.5678110623541829,
+            0.6131550009751259
+          ],
+          "interval_score_meV": 6460.962240926001,
+          "interval_score_CI95": [
+            5038.500664047169,
+            8034.623391542375
+          ]
+        }
+      },
+      "dev_feat": {
+        "q": 3.2443844858659796,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.8484682713347921,
+            "median_halfwidth_meV": 54.36795913746582,
+            "interval_score_meV": 130.28556428663472,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.8982494529540481,
+            "median_halfwidth_meV": 99.2487400451943,
+            "interval_score_meV": 154.8617489083516,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9228665207877462,
+            "median_halfwidth_meV": 158.87592439633758,
+            "interval_score_meV": 245.41168649841416,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.9310722100656456,
+            "median_halfwidth_meV": 300.42088276346533,
+            "interval_score_meV": 466.1301995259391,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.912472647702407,
+            "median_halfwidth_meV": 506.8770453402758,
+            "interval_score_meV": 1088.7202916313795,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.8807439824945296,
+            "median_halfwidth_meV": 780.9329328339296,
+            "interval_score_meV": 3300.4086220767313,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.8512035010940919,
+            "median_halfwidth_meV": 1097.949933359193,
+            "interval_score_meV": 7906.198847305534,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.8814733770970095,
+          "coverage_CI95": [
+            0.8673340687307904,
+            0.8945740716227637
+          ],
+          "interval_score_meV": 4098.442587004549,
+          "interval_score_CI95": [
+            3078.6894452311544,
+            5242.020438625444
+          ]
+        }
+      }
+    }
+  },
+  "orb_v3_conservative_inf_omat": {
+    "P_fit": 75.0,
+    "coefficients": {
+      "lin_P": [
+        -3.1604448945750714,
+        -0.0008689576453956523
+      ],
+      "feat": [
+        -3.117715748484764,
+        -0.04493461064549941,
+        0.18926905061015514,
+        -0.00045855210479930214
+      ],
+      "feat_noP": [
+        -3.119253631499173,
+        -0.05453172864125202,
+        0.12110642806301003
+      ],
+      "dev": [
+        -2.17564442187539,
+        0.3904429160947006
+      ],
+      "dev_feat": [
+        -1.7599043649071635,
+        0.4292395742175363,
+        -0.18858727714061224,
+        -1.5724829182499058
+      ]
+    },
+    "results": {
+      "const": {
+        "q": 0.13476674438018765,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9020787746170679,
+            "median_halfwidth_meV": 134.76674438018765,
+            "interval_score_meV": 248.5082055186959,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9524070021881839,
+            "median_halfwidth_meV": 134.76674438018765,
+            "interval_score_meV": 247.94513323040115,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.899890590809628,
+            "median_halfwidth_meV": 134.76674438018765,
+            "interval_score_meV": 292.392705372557,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8462800875273523,
+            "median_halfwidth_meV": 134.76674438018765,
+            "interval_score_meV": 378.960618595672,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.6903719912472648,
+            "median_halfwidth_meV": 134.76674438018765,
+            "interval_score_meV": 498.373761905148,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.5278993435448578,
+            "median_halfwidth_meV": 134.76674438018765,
+            "interval_score_meV": 668.6828798708923,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.39606126914660833,
+            "median_halfwidth_meV": 134.76674438018765,
+            "interval_score_meV": 949.3874031299455,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.538110867979577,
+          "coverage_CI95": [
+            0.5197045371591171,
+            0.5591828284034404
+          ],
+          "interval_score_meV": 705.4813483019951,
+          "interval_score_CI95": [
+            609.8813341802878,
+            802.6407274152098
+          ]
+        }
+      },
+      "iso_u": {
+        "q": 1.9744801556725116,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.8900437636761488,
+            "median_halfwidth_meV": 131.8380085071409,
+            "interval_score_meV": 247.36181787886915,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9513129102844639,
+            "median_halfwidth_meV": 131.8380085071409,
+            "interval_score_meV": 247.0205507696961,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9064551422319475,
+            "median_halfwidth_meV": 131.8380085071409,
+            "interval_score_meV": 289.1839771768748,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8528446389496718,
+            "median_halfwidth_meV": 131.8380085071409,
+            "interval_score_meV": 374.5252072275783,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.7292122538293216,
+            "median_halfwidth_meV": 136.4211581226961,
+            "interval_score_meV": 475.0815129138188,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.5984682713347921,
+            "median_halfwidth_meV": 171.850580650411,
+            "interval_score_meV": 600.9414537479057,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.49398249452954046,
+            "median_halfwidth_meV": 175.32834419571262,
+            "interval_score_meV": 826.1028069532175,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.6072210065645515,
+          "coverage_CI95": [
+            0.5868723996462226,
+            0.6280567209185393
+          ],
+          "interval_score_meV": 634.0419245383141,
+          "interval_score_CI95": [
+            541.1962659540169,
+            730.3020219853478
+          ]
+        }
+      },
+      "nearest_bin": {
+        "q": 2.497446350089948,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9447483588621444,
+            "median_halfwidth_meV": 166.7569826940806,
+            "interval_score_meV": 256.1016738328637,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9688183807439825,
+            "median_halfwidth_meV": 166.7569826940806,
+            "interval_score_meV": 268.92601129567333,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9321663019693655,
+            "median_halfwidth_meV": 166.7569826940806,
+            "interval_score_meV": 295.6161724770676,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.900984682713348,
+            "median_halfwidth_meV": 166.7569826940806,
+            "interval_score_meV": 366.9867009109117,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.8326039387308534,
+            "median_halfwidth_meV": 172.5540378057264,
+            "interval_score_meV": 431.32395026886735,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.7417943107221007,
+            "median_halfwidth_meV": 217.36739372800892,
+            "interval_score_meV": 510.1121807540092,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.6405908096280087,
+            "median_halfwidth_meV": 221.76628720269724,
+            "interval_score_meV": 685.7761196225365,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.7383296863603209,
+          "coverage_CI95": [
+            0.721474795640327,
+            0.7577123683907082
+          ],
+          "interval_score_meV": 542.404083548471,
+          "interval_score_CI95": [
+            454.71166456544057,
+            635.5858526680387
+          ]
+        }
+      },
+      "lin_P": {
+        "q": 3.2713478436229106,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.912472647702407,
+            "median_halfwidth_meV": 138.72762369934088,
+            "interval_score_meV": 248.7650011963715,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9529540481400438,
+            "median_halfwidth_meV": 135.74641204415144,
+            "interval_score_meV": 248.46153219337162,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.899890590809628,
+            "median_halfwidth_meV": 132.8292656608671,
+            "interval_score_meV": 292.39482515233743,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8353391684901532,
+            "median_halfwidth_meV": 129.9748078075656,
+            "interval_score_meV": 381.81296825427586,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.6608315098468271,
+            "median_halfwidth_meV": 127.18169132806261,
+            "interval_score_meV": 515.3070309883633,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.487964989059081,
+            "median_halfwidth_meV": 124.44859801612313,
+            "interval_score_meV": 709.0708336963953,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.3490153172866521,
+            "median_halfwidth_meV": 121.77423799333693,
+            "interval_score_meV": 1017.7583601231448,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.49927060539752005,
+          "coverage_CI95": [
+            0.47975660015094196,
+            0.5206433514187896
+          ],
+          "interval_score_meV": 747.3787416026346,
+          "interval_score_CI95": [
+            650.691182141672,
+            845.4836417443912
+          ]
+        }
+      },
+      "feat": {
+        "q": 3.269483353063824,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9135667396061269,
+            "median_halfwidth_meV": 138.92124451880647,
+            "interval_score_meV": 249.62353737358967,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9518599562363238,
+            "median_halfwidth_meV": 135.237074300049,
+            "interval_score_meV": 247.97097981978845,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.899890590809628,
+            "median_halfwidth_meV": 132.449864151377,
+            "interval_score_meV": 291.82664241514277,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8353391684901532,
+            "median_halfwidth_meV": 130.12005144682388,
+            "interval_score_meV": 381.21723692319205,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.6668490153172867,
+            "median_halfwidth_meV": 127.80801712027746,
+            "interval_score_meV": 513.0774132489198,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.4912472647702407,
+            "median_halfwidth_meV": 125.55318029082852,
+            "interval_score_meV": 704.1710457220117,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.3528446389496718,
+            "median_halfwidth_meV": 123.41929854228498,
+            "interval_score_meV": 1007.8434502842811,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.5036469730123997,
+          "coverage_CI95": [
+            0.4853173641098378,
+            0.5252193075706292
+          ],
+          "interval_score_meV": 741.6973030850709,
+          "interval_score_CI95": [
+            645.5761150392558,
+            839.575672544288
+          ]
+        }
+      },
+      "feat_noP": {
+        "q": 3.2883192983658724,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9086433260393874,
+            "median_halfwidth_meV": 138.288951435155,
+            "interval_score_meV": 249.73984689891424,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9529540481400438,
+            "median_halfwidth_meV": 135.66687184058478,
+            "interval_score_meV": 248.11166131032624,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.900984682713348,
+            "median_halfwidth_meV": 133.68073869659474,
+            "interval_score_meV": 291.8910287889307,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.838074398249453,
+            "median_halfwidth_meV": 132.27994397011335,
+            "interval_score_meV": 380.1326024791293,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.6794310722100656,
+            "median_halfwidth_meV": 130.9069298804737,
+            "interval_score_meV": 506.31991578778457,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.5065645514223195,
+            "median_halfwidth_meV": 129.64639206732807,
+            "interval_score_meV": 687.9098933819887,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.3741794310722101,
+            "median_halfwidth_meV": 128.55606508085242,
+            "interval_score_meV": 980.4852574510394,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.5200583515681984,
+          "coverage_CI95": [
+            0.5016223663070819,
+            0.5408729580927385
+          ],
+          "interval_score_meV": 724.9050222069376,
+          "interval_score_CI95": [
+            629.2545949401657,
+            822.3354071192841
+          ]
+        }
+      },
+      "dev": {
+        "q": 2.783042762750178,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.8769146608315098,
+            "median_halfwidth_meV": 110.9493231773116,
+            "interval_score_meV": 202.53279470939637,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.925054704595186,
+            "median_halfwidth_meV": 108.55917781728927,
+            "interval_score_meV": 204.87982620994336,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.9070021881838074,
+            "median_halfwidth_meV": 118.76640113801207,
+            "interval_score_meV": 229.80152243291076,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8916849015317286,
+            "median_halfwidth_meV": 153.4443155978896,
+            "interval_score_meV": 291.8916603809597,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.8714442013129103,
+            "median_halfwidth_meV": 191.27406763504305,
+            "interval_score_meV": 354.12239362793434,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.8457330415754923,
+            "median_halfwidth_meV": 227.6903021400268,
+            "interval_score_meV": 440.8654039614969,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.7970459518599562,
+            "median_halfwidth_meV": 262.90108951565145,
+            "interval_score_meV": 604.2641119973052,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.838074398249453,
+          "coverage_CI95": [
+            0.8226447329610223,
+            0.8536909607372373
+          ],
+          "interval_score_meV": 466.4173031955788,
+          "interval_score_CI95": [
+            389.1706446692943,
+            552.0160723215506
+          ]
+        }
+      },
+      "dev_feat": {
+        "q": 2.782578759725138,
+        "by_pressure": {
+          "0.0": {
+            "coverage": 0.9157549234135668,
+            "median_halfwidth_meV": 126.8518954901754,
+            "interval_score_meV": 202.1545848674238,
+            "unseen": false
+          },
+          "25.0": {
+            "coverage": 0.9332603938730853,
+            "median_halfwidth_meV": 113.88699042248712,
+            "interval_score_meV": 204.87487884199956,
+            "unseen": false
+          },
+          "50.0": {
+            "coverage": 0.8938730853391685,
+            "median_halfwidth_meV": 115.05238427202232,
+            "interval_score_meV": 231.51504573187248,
+            "unseen": false
+          },
+          "75.0": {
+            "coverage": 0.8577680525164114,
+            "median_halfwidth_meV": 139.89315244910563,
+            "interval_score_meV": 297.54407183430055,
+            "unseen": false
+          },
+          "100.0": {
+            "coverage": 0.8101750547045952,
+            "median_halfwidth_meV": 163.7099369720018,
+            "interval_score_meV": 366.91189194396037,
+            "unseen": true
+          },
+          "125.0": {
+            "coverage": 0.7412472647702407,
+            "median_halfwidth_meV": 183.90175942685556,
+            "interval_score_meV": 470.152604565207,
+            "unseen": true
+          },
+          "150.0": {
+            "coverage": 0.6597374179431073,
+            "median_halfwidth_meV": 200.249617009492,
+            "interval_score_meV": 663.7372850356891,
+            "unseen": true
+          }
+        },
+        "unseen": {
+          "coverage": 0.7370532458059811,
+          "coverage_CI95": [
+            0.7185113897516284,
+            0.7549116885438354
+          ],
+          "interval_score_meV": 500.26726051495206,
+          "interval_score_CI95": [
+            417.64522045322144,
+            587.8868391297333
+          ]
+        }
+      }
+    }
+  }
+}

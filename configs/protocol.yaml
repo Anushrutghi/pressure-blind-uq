@@ -1,0 +1,31 @@
+# Frozen protocol constants (definitions.md, protocol v6). Change only via limitations_log.md.
+protocol_version: v6
+guiding_principle: "A failed hypothesis is a research result, not a failed project."
+data:
+  primary: alexandria_pbe_pressure   # 9,155 materials x 7 pressures
+  energy_target: "E = H - P_target * V"
+  stress_convention: ase_tension_positive
+splits: {grouping: chemsys, calibration: 0.4, validation: 0.2, test: 0.4, seed: 20261216, file: configs/splits_v6.json}
+pressure_bins_GPa: [0, 25, 50, 75, 100, 125, 150]
+pressure_bins_fallback_GPa: [[0, 25], [50, 75], [100, 125, 150]]
+f_abs:
+  primary: {quantity: energy_per_atom, tau_meV: 25}
+  sweep: {energy_meV: [5, 10, 25, 50, 100], force_eV_A: [0.05, 0.1, 0.25, 0.5, 1.0], pressure_GPa: [0.5, 1, 2.5, 5, 10]}
+f_dec: {too_close_factor: 2.0}
+signal_C:
+  q_percentile: 1.0
+  radius_A: 6.0
+  min_pair_samples: 50
+  fallback_factor: 0.9
+  sensitivity: {q_percentile: [0.5, 2, 5], radius_A: [5, 7], min_pair_samples: [30, 100], fallback_factor: [0.85, 0.95]}
+  fitting_settings: [T1_per_model, T2_joint, T3_leave_one_architecture_out]
+stats: {bootstrap: 2000, bootstrap_unit: material_group, alpha: 0.05, correction: holm, sidedness: one_sided}
+confirmatory: [R1_shared_fraction_trend, R2_delta_auroc, R4_T3_delta_auroc, S1_specificity]
+descriptive_only: [R3_decision_aware]   # E3 pairs gate failed (205 < 300); user decision (a), 2026-12-16
+claim_rules: {generalization_min_models_significant: 4, of_models: 5, falsified_if_ci_includes_zero_for_models: 2}
+power: {min_test_chemsys: 30, min_structs_per_bin: 200, min_pos_per_bin: 150, min_neg_per_bin: 150, max_ci_halfwidth: 0.07}
+v_seed: {K: 5, scope: heads_on_frozen_backbone}
+models:
+  pilot: [mace_mp_0_medium, orb_v3_conservative_inf_omat, mattersim_v1_5m]
+  disjoint_pair: [mace_mp_0_medium, orb_v3_conservative_inf_omat]
+  excluded: [mattersim_ap_ft_0, esen_ap_ft_0]

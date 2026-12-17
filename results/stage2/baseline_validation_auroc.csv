@@ -1,0 +1,5 @@
+model,score,auroc_val,n,n_pos,n_unlabelled,n_inf
+mace_mp_0_medium,u_lat_max,0.8200471195371913,12796,9911,0,196
+mace_mp_0_medium,v_seed,0.7495877608812014,12796,9911,0,0
+orb_v3_conservative_inf_omat,u_orbconf,0.5838477542021747,12796,10264,0,0
+orb_v3_conservative_inf_omat,u_orbconf_mean,0.5905610446610741,12796,10264,0,0
