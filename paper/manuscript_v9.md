@@ -2,7 +2,7 @@
 title: "What Do the Uncertainty Estimates of Two Universal Interatomic Potentials Capture Under Compression? Composition, Strain and Catastrophic Failures"
 authors: "Anushrut Ghimire"
 affiliation: "Independent researcher"
-date: "December 2026 · Preprint, version 9"
+date: "December 2026 · Preprint, version 9 · Code and data: <a href='https://github.com/Anushrutghi/pressure-blind-uq'>github.com/Anushrutghi/pressure-blind-uq</a>"
 keywords: "universal machine-learned interatomic potentials · uncertainty quantification · high-pressure materials science · distribution shift · conformal prediction · DFT reference dependence"
 ---
 
