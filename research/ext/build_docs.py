@@ -12,7 +12,7 @@ src, stem = pathlib.Path(sys.argv[1]).resolve(), pathlib.Path(sys.argv[2]).resol
 code = (ROOT / "paper/build_paper.py").read_text().split("out = HERE /")[0].replace("HERE = Path(__file__).resolve().parent", "HERE = Path(os.environ['DOC_DIR'])").replace("from pathlib import Path\nimport os", "import os\nfrom pathlib import Path")
 code = code.replace("import re\n", "import re, os\n", 1); code = code.replace(r"(Table \d+\.)", r"(Table [A-Z]?\d+\.)")
 os.environ.update(DOC_DIR=str(src.parent), PAPER_SRC=src.name); ns = {"__file__": str(src)}; exec(compile(code, "build_paper", "exec"), ns)
-html = ns["html"].replace('<html>', '<html lang="en">').replace("</style>", "td, th { hyphens: none; }</style>", 1); h = src.parent / (stem.name + ".tmp.html"); h.write_text(html); pdf = stem.with_suffix(".pdf")
+html = re.sub(r'<div class="kicker">.*?</div>', '', ns["html"], flags=re.S).replace('<html>', '<html lang="en">').replace("</style>", "td, th { hyphens: none; }</style>", 1); h = src.parent / (stem.name + ".tmp.html"); h.write_text(html); pdf = stem.with_suffix(".pdf")
 subprocess.run(["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf}", h.as_uri()], check=True, capture_output=True, timeout=180); h.unlink()
 D = Document(); s = D.sections[0]; s.page_width, s.page_height = Cm(21), Cm(29.7); s.left_margin = s.right_margin = Cm(2.2); s.top_margin = s.bottom_margin = Cm(2)
 st = D.styles["Normal"]; st.font.name = "Cambria"; st.font.size = Pt(10.5); st.paragraph_format.space_after = Pt(6)
