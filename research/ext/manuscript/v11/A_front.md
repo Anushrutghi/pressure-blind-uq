@@ -55,7 +55,7 @@ No chemical system occurs in more than one OpenCSP sample, and none of the sampl
 
 - **Alexandria** was split 40/20/40 by chemical system into calibration, validation and test sets.
 - **OpenCSP.** Sample 1 contains only systems absent from MPtrj, the training set of the models. Sample 2 contains 2,500 such systems and 2,500 that are present. Samples 3 and 4 keep the natural mix. The public archive contains 1,195,867 structures, and the paper states 1,522,206. The difference, 326,339, equals the size that the paper gives for a subset of molecular-dynamics structures, and no folder of the archive carries such a label. We infer that this subset was not released.
-- **OMat24** is close to the models' training data in DFT settings and far from it in structure type. Its parent crystals were drawn from the Alexandria PBE database, so it is a separate dataset with its own perturbations and DFT calculations, and not an independent source of crystal structures.
+- **OMat24** was sampled with 4,000 test, 500 calibration and 2,000 offset structures. Of the test structures, 76 contain an element without a usable offset (Section 3.6) and were left out, as were 7 calibration structures; 3,924 test structures were analysed. No OpenCSP test structure was lost in this way in samples 2 to 4. The dataset is close to the models' training data in DFT settings and far from it in structure type. Its parent crystals were drawn from the Alexandria PBE database, so it is a separate dataset with its own perturbations and DFT calculations, and not an independent source of crystal structures.
 
 ## 3.2 Models
 
@@ -91,6 +91,41 @@ We call an error above 0.5 eV/atom *large* and above 1 eV/atom *severe*. Both ar
 - **Intervals.** Bootstrap over chemical systems with paired differences; 300 to 4,000 resamples. *Adjusted* intervals are Bonferroni-corrected over the decisions of a protocol.
 - **Verdicts.** "Supported" or "contradicted" requires the adjusted interval to lie on one side of the threshold fixed in advance; otherwise the result is "inconclusive".
 - **Independent check.** Main estimates were recomputed by scripts that import no project code. For the prospective tests these scripts were written before the results were read.
+
+## 3.6 Definitions
+
+Structure *s* has *n* atoms and element fractions *x*<sub>e</sub>. Model *m* predicts the energy *E*<sub>m</sub>, the atomic forces and the pressure.
+
+**Offsets and error.** The per-atom difference *y* = (*E*<sub>DFT</sub> − *E*<sub>m</sub>)/*n* is fitted on separate low-pressure structures by a linear model in the element fractions, without intercept and with Huber loss. This gives offsets *c*<sub>e</sub>. The energy error is
+<div class="eq"><p><i>e</i> = | <i>y</i> − Σ<sub>e</sub> <i>x</i><sub>e</sub> <i>c</i><sub>e</sub> |.&nbsp;&nbsp;&nbsp;(1)</p></div>
+An element needs at least five fitting structures to receive an offset. Structures with an element below that number are left out of the analysis. On Alexandria *c*<sub>e</sub> = 0 unless stated.
+
+**Latent distance.** With descriptor *z*<sub>i</sub> of atom *i* and N<sub>5</sub>(*i*) its five nearest reference descriptors of the same element,
+<div class="eq"><p><i>u</i> = max<sub>i</sub> (1/5) Σ<sub>k∈N5(i)</sub> ‖<i>z</i><sub>i</sub> − <i>z</i><sub>k</sub>‖,&nbsp;&nbsp;&nbsp;(2)</p></div>
+and *u* = ∞ if the reference holds fewer than five atoms of an element in *s*.
+
+**Ensemble spread.** The sample standard deviation over the three MACE models, with mean energy *Ē*:
+<div class="eq"><p>σ = [ ½ Σ<sub>m</sub> (<i>E</i><sub>m</sub>/<i>n</i> − <i>Ē</i>/<i>n</i>)<sup>2</sup> ]<sup>1/2</sup>.&nbsp;&nbsp;&nbsp;(3)</p></div>
+The atomic force disagreement is the square root of the summed variances of the three force components of an atom.
+
+**Cross-model disagreement.** With offsets *d*<sub>e</sub> fitted in the same way to the difference of the two models, so that no DFT label enters,
+<div class="eq"><p><i>D</i> = | (<i>E</i><sub>CHGNet</sub> − <i>E</i><sub>MACE</sub>)/<i>n</i> − Σ<sub>e</sub> <i>x</i><sub>e</sub> <i>d</i><sub>e</sub> |.&nbsp;&nbsp;&nbsp;(4)</p></div>
+Here an element with too few fitting structures receives *d*<sub>e</sub> = 0, and the structure is kept.
+
+**Model strain.** *S* = 1 − *V*/*V*<sub>0</sub>, where *V*<sub>0</sub> is the volume at which the model pressure vanishes when the cell is scaled isotropically at fixed fractional coordinates.
+
+**Ranking.** For a signal *q*, the reported correlation is the mean over the pressure bins *b* = 1, …, *K*,
+<div class="eq"><p><i>B</i>(<i>q</i>) = (1/<i>K</i>) Σ<sub>b</sub> ρ<sub>Spearman</sub>(<i>q</i>, <i>e</i> | <i>b</i>),&nbsp;&nbsp;&nbsp;(5)</p></div>
+with infinite values ranked highest and ties given their average rank.
+
+**Recall.** For a budget *f* and a threshold *t*, with *T*<sub>f</sub> the fraction *f* of structures with the highest signal and ties broken at random,
+<div class="eq"><p><i>R</i><sub>f</sub> = |{<i>s</i> ∈ <i>T</i><sub>f</sub> : <i>e</i> &gt; <i>t</i>}| / |{<i>s</i> : <i>e</i> &gt; <i>t</i>}|.&nbsp;&nbsp;&nbsp;(6)</p></div>
+
+**Acceptance.** Calibration structures are sorted by score, and thresholds at 5% steps are tested from the strictest. If *k* of the *n*<sub>a</sub> calibration structures below a threshold have *e* > 0.5 eV/atom, the one-sided 90% Clopper–Pearson bound is
+<div class="eq"><p><i>U</i> = Beta<sup>−1</sup>(0.90; <i>k</i> + 1, <i>n</i><sub>a</sub> − <i>k</i>).&nbsp;&nbsp;&nbsp;(7)</p></div>
+Testing stops at the first threshold where *U* exceeds the limit (10% in E024, E025 and E027; 8% in E028). The last threshold that passed is used, and new structures with scores at or below it are accepted. The first step is 5% of the calibration sample in E024, E025 and E027, and 10% in E028.
+
+## 3.7 Status of the analyses
 
 **Table 3.** Status of each analysis.
 

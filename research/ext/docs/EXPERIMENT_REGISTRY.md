@@ -24,3 +24,12 @@ Generated from `research/EXPERIMENT_REGISTRY.csv`. Negative and withdrawn result
 | E016 | Signals rank force and pressure errors | exploratory | Alexandria test split | ORB-v3 head +0.33 beyond strain for forces, ~0 for energy | research/ext/results/E015_E016.json |
 | E017 | Pressure trends survive model-free reference alignment | post hoc | E005 and E010 materials | Lanthanide rise robust to five estimators; non-lanthanide rise is an offset artefact | research/ext/results/E017.json |
 | E018 | Latent distance is the better warning for lanthanides when strain comes from the model | pre-registered, informed by E011 | Alexandria test split, 3,193 materials | NOT supported: strain better in N (+0.21) and L (+0.10). v9 lanthanide claim withdrawn | research/ext/results/E018.json |
+| E019, E020 | Missing-element flag, then ensemble spread, beats latent distance on new systems | pre-registered, prospective | OpenCSP sample 2 (5,000) | R1–R5 supported | research/ext/results/E019.json |
+| E021 | Strain and latent distance rank better on Alexandria for matched systems | pre-registered, data partly known | 1,439 pairs | M1 supported on raw errors, not after offset removal; M2 inconclusive | research/ext/results/E021.json |
+| E022 | Coverage of 90% intervals under shift | exploratory | Alexandria, OpenCSP | No transfer without local labels | research/ext/results/E022.json |
+| E023 | Signal benchmark | exploratory | OpenCSP samples 1 and 2 | Cross-model disagreement best | research/ext/results/E023.json |
+| E024 | PRESSURE-GUARD on OMat24 | pre-registered, prospective | OMat24 (3,924 of 4,000 test structures) | G2 inconclusive, G4, G6, G7 supported, G8 contradicted; NOT validated | research/ext/results/E024.json |
+| E025 | PRESSURE-GUARD on OpenCSP | pre-registered, prospective | OpenCSP sample 3 (3,000 test) | G1, G3 supported, G5 not met; NOT validated | research/ext/results/E025.json |
+| E026 | Change of training data, same architecture | pre-registered, data partly known | 2,500 OpenCSP structures | T1–T3 supported | research/ext/results/E026.json |
+| E027 | Cross-model disagreement beats ensemble spread | pre-registered, prospective | E019, E024, E025 samples | H1, H2, H4–H9 supported, H3 inconclusive | research/ext/results/E027.json |
+| E028 | Corrected acceptance rule | pre-registered, prospective | OpenCSP sample 4 (3,000 test) | K1–K4 supported; validated for this generator | research/ext/results/E028.json |

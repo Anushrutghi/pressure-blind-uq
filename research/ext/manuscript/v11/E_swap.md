@@ -1,6 +1,6 @@
 # 10. Same architecture, different training data
 
-All models judged so far were trained on MPtrj. We therefore applied MACE-OMAT-0 medium, the same architecture trained on OMat24, to 2,500 structures of OpenCSP sample 1, with its own offsets and its own latent reference (E026). Three statements were fixed in advance.
+Every model judged on external data so far was trained on MPtrj. We therefore applied MACE-OMAT-0 medium, the same architecture trained on OMat24, to 2,500 structures of OpenCSP sample 1, with its own offsets and its own latent reference (E026). Three statements were fixed in advance.
 
 **Table 15.** Pre-registered decisions on the change of training data. Intervals adjusted for three decisions.
 

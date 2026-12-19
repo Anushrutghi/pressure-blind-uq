@@ -27,7 +27,7 @@ The framework sorts structures into three tiers: recompute with DFT, review, and
 |---|---|---|---|---|
 | Learned guard | **0.45** | **0.68** | 0.39 | 0.59 |
 | Simple guard | 0.29 | 0.53 | 0.40 | 0.59 |
-| Ensemble spread | 0.24 | 0.43 | **0.41** | 0.59 |
+| Ensemble spread | 0.24 | 0.42 | **0.41** | 0.59 |
 | Latent distance, maximum | 0.26 | 0.52 | 0.24 | 0.41 |
 | Model strain | – | – | 0.16 | 0.25 |
 

@@ -29,7 +29,7 @@
 | Group | Structures | Median error (eV/atom) | Severe errors | Latent distance | Ensemble spread |
 |---|---|---|---|---|---|
 | All | 10,000 | 0.21 | 10.9% | 0.35 | 0.23 |
-| No missing element | 8,071 | 0.18 | 7.0% | 0.18 | 0.32 |
+| No missing element | 8,071 | 0.17 | 7.0% | 0.18 | 0.32 |
 | Missing element | 1,929 | 0.55 | 27.5% | none (all infinite) | 0.02 |
 | Noble gas | 2,388 | 0.61 | 31.7% | −0.23 | 0.10 |
 | Lanthanide | 3,882 | 0.22 | 11.1% | 0.33 | 0.24 |

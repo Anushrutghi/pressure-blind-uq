@@ -1763,7 +1763,7 @@ Interpretation follows the frozen rules (protocol §10) in `research/E007_CLAIM_
 
 # S14. Analyses added after the second review
 
-The second review and the final audit and re-audit were performed by separate instances of an AI assistant, not by human reviewers (see the main text, *Use of AI tools*).
+The second review and the final audit and re-audit were performed by separate instances of an AI assistant, not by human reviewers.
 
 ## S14.1 E011: strain from MACE-MP-0's own relaxations (pre-registered exploratory)
 

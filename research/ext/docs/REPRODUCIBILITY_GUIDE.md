@@ -20,7 +20,23 @@ v9 analyses: see `REPRODUCE.md` in the repository. Extension, from the repositor
 | Figures | `python research/ext/make_figures.py` | `figures/` |
 | Documents | `python research/ext/build_docs.py SRC.md OUT` | DOCX, PDF |
 
-## What cannot be reproduced from the public release today
-- Per-structure predictions (`results/singlepoints`, 253 MB; `results/latent_kaggle`, 280 MB; `research/ext/scores`, 483 MB) are git-ignored. **They must be deposited, for example on Zenodo.** Otherwise they have to be regenerated, with a GPU for ORB-v3 and MatterSim.
-- The extension branch `research-extension` has not been pushed.
-- A rerun in a clean environment has not been done.
+## Version 11 experiments (E019–E028)
+
+| Step | Command | Output |
+|---|---|---|
+| **Quick check, no model runs** | `python research/ext/verify_v11.py` | 11 main estimates |
+| Numbers printed in the paper | `python research/ext/audit/check_manuscript.py` | comparison of 270 numbers with the result files |
+| E019 sample, runs, analysis | `python -m research.ext.e019_sets`; `bash research/ext/run_e019.sh`; `python -m research.ext.e019_analyse` | `results/E019.json` |
+| E022 calibration, E023 benchmark | `python -m research.ext.e022_calibration`; `python -m research.ext.e023_benchmark` | `results/E022.json`, `E023.json` |
+| Fit and freeze the guards | `python -m research.ext.guard_dev`; `guard_freeze`; `cross_freeze` | `results/guard_*.joblib`, hashes in `guard_frozen.json`, `guard_cross_frozen.json` |
+| Samples E021, E024, E025, E026 | `python -m research.ext.omat_index`; `python -m research.ext.v11_sets` | `results/E021_manifest.csv`, `E024_`, `E025_` |
+| Model runs (CPU hours, resumable) | `bash research/ext/run_v11.sh`; `bash research/ext/run_v11b.sh` | `scores/` |
+| E021, E024, E025, E026 | `python -m research.ext.v11_analyse e021` (then `e024`, `e025`, `e026`); `python -m research.ext.v11_sens` | `results/E021.json` … `E026.json`, `E024_sensitivity.json` |
+| E027 | `python -m research.ext.v11_cross`; `python -m research.ext.e019_disagreement` | `results/E027.json`, `E019_disagreement.json` |
+| E028 | `python -m research.ext.e028_sets`; `bash research/ext/run_e028.sh`; `python -m research.ext.e028_analyse` | `results/E028.json` |
+| Separate checks | `python research/ext/audit/check_e019.py`, `check_v11.py`, `check_v11_cross.py`, `check_e028.py` | `audit/*.json` |
+| Figures and text | `python research/ext/make_figures_v11.py`; `manuscript/make_supplement_v11.py`; `manuscript/make_manuscript_v11.py` | `figures/v11_*.png`, `manuscript/v11/` |
+
+## What needs files that are not in the GitHub repository
+- The separate checks and all analyses above, except the first two rows, need the raw model outputs (`research/ext/scores`, about 610 MB compressed together with the results) and the structure files (`research/ext/sets`). The outputs will be deposited separately. The structure files are rebuilt by the `*_sets.py` scripts from the public datasets.
+- E026, E027 and E028 were rerun from a fresh copy with the stored outputs and gave identical result files, on the same computer. A rerun of the model calculations on another machine has not been done.

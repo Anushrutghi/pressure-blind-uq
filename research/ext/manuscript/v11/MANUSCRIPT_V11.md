@@ -68,7 +68,7 @@ No chemical system occurs in more than one OpenCSP sample, and none of the sampl
 
 - **Alexandria** was split 40/20/40 by chemical system into calibration, validation and test sets.
 - **OpenCSP.** Sample 1 contains only systems absent from MPtrj, the training set of the models. Sample 2 contains 2,500 such systems and 2,500 that are present. Samples 3 and 4 keep the natural mix. The public archive contains 1,195,867 structures, and the paper states 1,522,206. The difference, 326,339, equals the size that the paper gives for a subset of molecular-dynamics structures, and no folder of the archive carries such a label. We infer that this subset was not released.
-- **OMat24** is close to the models' training data in DFT settings and far from it in structure type. Its parent crystals were drawn from the Alexandria PBE database, so it is a separate dataset with its own perturbations and DFT calculations, and not an independent source of crystal structures.
+- **OMat24** was sampled with 4,000 test, 500 calibration and 2,000 offset structures. Of the test structures, 76 contain an element without a usable offset (Section 3.6) and were left out, as were 7 calibration structures; 3,924 test structures were analysed. No OpenCSP test structure was lost in this way in samples 2 to 4. The dataset is close to the models' training data in DFT settings and far from it in structure type. Its parent crystals were drawn from the Alexandria PBE database, so it is a separate dataset with its own perturbations and DFT calculations, and not an independent source of crystal structures.
 
 ## 3.2 Models
 
@@ -104,6 +104,41 @@ We call an error above 0.5 eV/atom *large* and above 1 eV/atom *severe*. Both ar
 - **Intervals.** Bootstrap over chemical systems with paired differences; 300 to 4,000 resamples. *Adjusted* intervals are Bonferroni-corrected over the decisions of a protocol.
 - **Verdicts.** "Supported" or "contradicted" requires the adjusted interval to lie on one side of the threshold fixed in advance; otherwise the result is "inconclusive".
 - **Independent check.** Main estimates were recomputed by scripts that import no project code. For the prospective tests these scripts were written before the results were read.
+
+## 3.6 Definitions
+
+Structure *s* has *n* atoms and element fractions *x*<sub>e</sub>. Model *m* predicts the energy *E*<sub>m</sub>, the atomic forces and the pressure.
+
+**Offsets and error.** The per-atom difference *y* = (*E*<sub>DFT</sub> − *E*<sub>m</sub>)/*n* is fitted on separate low-pressure structures by a linear model in the element fractions, without intercept and with Huber loss. This gives offsets *c*<sub>e</sub>. The energy error is
+<div class="eq"><p><i>e</i> = | <i>y</i> − Σ<sub>e</sub> <i>x</i><sub>e</sub> <i>c</i><sub>e</sub> |.&nbsp;&nbsp;&nbsp;(1)</p></div>
+An element needs at least five fitting structures to receive an offset. Structures with an element below that number are left out of the analysis. On Alexandria *c*<sub>e</sub> = 0 unless stated.
+
+**Latent distance.** With descriptor *z*<sub>i</sub> of atom *i* and N<sub>5</sub>(*i*) its five nearest reference descriptors of the same element,
+<div class="eq"><p><i>u</i> = max<sub>i</sub> (1/5) Σ<sub>k∈N5(i)</sub> ‖<i>z</i><sub>i</sub> − <i>z</i><sub>k</sub>‖,&nbsp;&nbsp;&nbsp;(2)</p></div>
+and *u* = ∞ if the reference holds fewer than five atoms of an element in *s*.
+
+**Ensemble spread.** The sample standard deviation over the three MACE models, with mean energy *Ē*:
+<div class="eq"><p>σ = [ ½ Σ<sub>m</sub> (<i>E</i><sub>m</sub>/<i>n</i> − <i>Ē</i>/<i>n</i>)<sup>2</sup> ]<sup>1/2</sup>.&nbsp;&nbsp;&nbsp;(3)</p></div>
+The atomic force disagreement is the square root of the summed variances of the three force components of an atom.
+
+**Cross-model disagreement.** With offsets *d*<sub>e</sub> fitted in the same way to the difference of the two models, so that no DFT label enters,
+<div class="eq"><p><i>D</i> = | (<i>E</i><sub>CHGNet</sub> − <i>E</i><sub>MACE</sub>)/<i>n</i> − Σ<sub>e</sub> <i>x</i><sub>e</sub> <i>d</i><sub>e</sub> |.&nbsp;&nbsp;&nbsp;(4)</p></div>
+Here an element with too few fitting structures receives *d*<sub>e</sub> = 0, and the structure is kept.
+
+**Model strain.** *S* = 1 − *V*/*V*<sub>0</sub>, where *V*<sub>0</sub> is the volume at which the model pressure vanishes when the cell is scaled isotropically at fixed fractional coordinates.
+
+**Ranking.** For a signal *q*, the reported correlation is the mean over the pressure bins *b* = 1, …, *K*,
+<div class="eq"><p><i>B</i>(<i>q</i>) = (1/<i>K</i>) Σ<sub>b</sub> ρ<sub>Spearman</sub>(<i>q</i>, <i>e</i> | <i>b</i>),&nbsp;&nbsp;&nbsp;(5)</p></div>
+with infinite values ranked highest and ties given their average rank.
+
+**Recall.** For a budget *f* and a threshold *t*, with *T*<sub>f</sub> the fraction *f* of structures with the highest signal and ties broken at random,
+<div class="eq"><p><i>R</i><sub>f</sub> = |{<i>s</i> ∈ <i>T</i><sub>f</sub> : <i>e</i> &gt; <i>t</i>}| / |{<i>s</i> : <i>e</i> &gt; <i>t</i>}|.&nbsp;&nbsp;&nbsp;(6)</p></div>
+
+**Acceptance.** Calibration structures are sorted by score, and thresholds at 5% steps are tested from the strictest. If *k* of the *n*<sub>a</sub> calibration structures below a threshold have *e* > 0.5 eV/atom, the one-sided 90% Clopper–Pearson bound is
+<div class="eq"><p><i>U</i> = Beta<sup>−1</sup>(0.90; <i>k</i> + 1, <i>n</i><sub>a</sub> − <i>k</i>).&nbsp;&nbsp;&nbsp;(7)</p></div>
+Testing stops at the first threshold where *U* exceeds the limit (10% in E024, E025 and E027; 8% in E028). The last threshold that passed is used, and new structures with scores at or below it are accepted. The first step is 5% of the calibration sample in E024, E025 and E027, and 10% in E028.
+
+## 3.7 Status of the analyses
 
 **Table 3.** Status of each analysis.
 
@@ -267,7 +302,7 @@ The coverage guarantee of conformal prediction assumes exchangeability. The tran
 | Group | Structures | Median error (eV/atom) | Severe errors | Latent distance | Ensemble spread |
 |---|---|---|---|---|---|
 | All | 10,000 | 0.21 | 10.9% | 0.35 | 0.23 |
-| No missing element | 8,071 | 0.18 | 7.0% | 0.18 | 0.32 |
+| No missing element | 8,071 | 0.17 | 7.0% | 0.18 | 0.32 |
 | Missing element | 1,929 | 0.55 | 27.5% | none (all infinite) | 0.02 |
 | Noble gas | 2,388 | 0.61 | 31.7% | −0.23 | 0.10 |
 | Lanthanide | 3,882 | 0.22 | 11.1% | 0.33 | 0.24 |
@@ -320,7 +355,7 @@ The framework sorts structures into three tiers: recompute with DFT, review, and
 |---|---|---|---|---|
 | Learned guard | **0.45** | **0.68** | 0.39 | 0.59 |
 | Simple guard | 0.29 | 0.53 | 0.40 | 0.59 |
-| Ensemble spread | 0.24 | 0.43 | **0.41** | 0.59 |
+| Ensemble spread | 0.24 | 0.42 | **0.41** | 0.59 |
 | Latent distance, maximum | 0.26 | 0.52 | 0.24 | 0.41 |
 | Model strain | – | – | 0.16 | 0.25 |
 
@@ -394,7 +429,7 @@ This result does not extend to other generators. On OMat24, where few errors are
 
 # 10. Same architecture, different training data
 
-All models judged so far were trained on MPtrj. We therefore applied MACE-OMAT-0 medium, the same architecture trained on OMat24, to 2,500 structures of OpenCSP sample 1, with its own offsets and its own latent reference (E026). Three statements were fixed in advance.
+Every model judged on external data so far was trained on MPtrj. We therefore applied MACE-OMAT-0 medium, the same architecture trained on OMat24, to 2,500 structures of OpenCSP sample 1, with its own offsets and its own latent reference (E026). Three statements were fixed in advance.
 
 **Table 15.** Pre-registered decisions on the change of training data. Intervals adjusted for three decisions.
 
@@ -455,7 +490,7 @@ The idea of comparing architectures is not ours. Liu *et al.* [18] proposed a he
 
 # 13. Reproducibility and data availability
 
-The Alexandria benchmark, WBM-MatPES, OpenCSP, MPtrj and OMat24 are public. Code, protocols and result files for version 9 are at https://github.com/Anushrutghi/pressure-blind-uq. The extension reported here (E013–E028), with its tagged protocols, sample manifests, frozen guard files and their hashes, is in the project repository and **has not yet been released**. Per-structure predictions are also not yet public. Both will be deposited before submission. Every frozen analysis was run once. Its main estimates were recomputed by scripts that import no project code (Supplementary Information). E026, E027 and E028 were rerun from a fresh copy of the repository with the stored model outputs and gave identical result files. This was done on the same computer and with the same software environment. A complete rerun on another machine, including the model calculations, has not been done.
+The Alexandria benchmark, WBM-MatPES, OpenCSP, MPtrj and OMat24 are public. Code, protocols, sample manifests, frozen guard files with their hashes, result files and per-structure errors and signals are at https://github.com/Anushrutghi/pressure-blind-uq, for this version (E013–E028) and for version 9. The script `research/ext/verify_v11.py` recomputes the main estimates from these files without running a model. The raw model outputs (about 610 MB) and the original repository history, which holds the protocol tags, **have not yet been deposited**. Every frozen analysis was run once. Its main estimates were recomputed by scripts that import no project code (Supplementary Information). E026, E027 and E028 were rerun from a fresh copy of the repository with the stored model outputs and gave identical result files. This was done on the same computer and with the same software environment. A complete rerun on another machine, including the model calculations, has not been done.
 
 # 14. Conclusion
 

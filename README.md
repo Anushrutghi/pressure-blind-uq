@@ -22,9 +22,10 @@ Version 11 replaces version 9. Where they differ, version 11 holds: version 9's 
 ```bash
 pip install numpy pandas scipy pyarrow
 PYTHONPATH=. python research/ext/verify_v11.py
+python research/ext/audit/check_manuscript.py
 ```
 
-This recomputes 11 main estimates from the per-structure result files. It runs no model and downloads nothing.
+The first script recomputes 11 main estimates from the per-structure result files. The second compares 270 numbers printed in the paper with the result files. Neither runs a model. [`VERIFICATION_KIT.md`](VERIFICATION_KIT.md) guides a person who wants to check the study independently.
 
 ## Version 11 files (`research/ext/`)
 
