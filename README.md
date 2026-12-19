@@ -1,11 +1,8 @@
 # When do uncertainty warnings for universal interatomic potentials hold under compression?
 
-Code, frozen protocols and results for the preprint:
+> Anushrut Ghimire. *Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets.* Preprint, December 2026.
 
-> Anushrut Ghimire. *Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets.* Preprint, version 11 (December 2026).
-
-- Paper: [`paper/v11/MANUSCRIPT_V11.pdf`](paper/v11/MANUSCRIPT_V11.pdf)
-- Supplement: [`paper/v11/SUPPLEMENTARY_V11.pdf`](paper/v11/SUPPLEMENTARY_V11.pdf)
+**[Read the paper (PDF)](paper/v11/MANUSCRIPT_V11.pdf)** · [Supplement (PDF)](paper/v11/SUPPLEMENTARY_V11.pdf) · [All figures](figures/)
 
 ## Main findings
 
@@ -15,76 +12,27 @@ Intervals and caveats are in the paper.
 - **An acceptance rule** accepted 61% of 3,000 new OpenCSP structures, with 4.8% errors above 0.5 eV/atom against 25% in the whole sample. Its first version had failed its own criterion. It needs about 1,000 local labels and was not validated for other generators.
 - **Rankings of warning signals do not transfer.** Four of seven statements from the first benchmark were contradicted on external data.
 
-Version 11 replaces version 9. Where they differ, version 11 holds: version 9's claims about strain as the better warning, about lanthanide compounds and about catastrophic failures were restricted or withdrawn (`research/ext/docs/RESEARCH_CHANGELOG.md`).
+## Figures
 
-## Check the main numbers in one minute
+![Share of severe errors found against share of structures sent to DFT](figures/figure_2_severe_errors_found.png)
 
-```bash
-pip install numpy pandas scipy pyarrow
-PYTHONPATH=. python research/ext/verify_v11.py
-python research/ext/audit/check_manuscript.py
-```
+**Figure 2.** Share of severe errors found against the share of structures sent to DFT, on the two prospective datasets.
 
-The first script recomputes 11 main estimates from the per-structure result files. The second compares 270 numbers printed in the paper with the result files. Neither runs a model. [`VERIFICATION_KIT.md`](VERIFICATION_KIT.md) guides a person who wants to check the study independently.
+![Share of large errors by pressure](figures/figure_3_accepted_errors_by_pressure.png)
 
-## Version 11 files (`research/ext/`)
+**Figure 3.** Share of large errors by pressure among all structures (E028) and among those accepted by the cross-model guard, with the original procedure (E025 sample) and the corrected one (E028 sample).
 
-| Path | Contents |
-|---|---|
-| `protocols/` | protocols and amendments, frozen before the runs they describe |
-| `*_sets.py`, `score.py`, `iso.py` | sampling and label-blind model runs |
-| `v11_analyse.py`, `v11_cross.py`, `e028_analyse.py` | frozen analyses (E021 and E024–E026; E027; E028) |
-| `results/` | result files, sample manifests, per-structure rows, frozen guard models |
-| `audit/` | checks that import no project code |
-| `docs/` | data and model provenance, changelog, experiment registry |
-| `manuscript/`, `figures/` | sources of the paper, supplement and figures |
+![Coverage of nominal 90% intervals](figures/figure_1_calibration.png)
 
-Rerunning from raw data also needs the public datasets, the model checkpoints and the raw model outputs (about 610 MB compressed). The raw outputs are too large for GitHub and will be archived separately. OpenCSP and OMat24 are distributed by their authors under CC BY 4.0; the manifests here list the sampled structures with their reference energies.
+**Figure 1.** Coverage of nominal 90% intervals over all structures and in the worst subgroup, within a dataset and after transfer (exploratory).
 
-# Earlier work: version 9
+## Code and data
 
-- Paper: [`paper/paper_v9.pdf`](paper/paper_v9.pdf), supplement: [`paper/supplementary_v9.pdf`](paper/supplementary_v9.pdf)
+This page holds only the papers and figures. The code, frozen protocols and result files named in the paper, including `research/ext/verify_v11.py`, are in the [full research record](https://github.com/Anushrutghi/pressure-blind-uq/tree/78309fac5ec6924c7ebe84351e06a389f27c4000).
 
-## Repository layout
+## Earlier version
 
-| Path | Contents |
-|---|---|
-| `pbu/` | analysis package (data loading, splits, scores, all experiments) |
-| `tests/` | unit tests (`python -m pytest tests`) |
-| `configs/` | frozen protocol configuration and chemical-system splits |
-| `definitions.md` | frozen definitions of metrics and failures (protocol v6) |
-| `research/protocols/`, `research/protocol/` | pre-registration documents (E004, E007, E011, step 4 plan) |
-| `research/EXPERIMENT_REGISTRY.csv`, `registry/runs.jsonl` | experiment registry and run log (code version, checkpoint, split hash) |
-| `research/results/`, `results/` | result files behind every number in the paper |
-| `research/archive/E010_raw/` | raw outputs of the pre-registered replication, with checksums |
-| `research/audit/` | post hoc and audit analysis scripts |
-| `research/*.md` | experiment reports, independent reviews, audits and responses |
-| `notebooks/` | Kaggle (T4 GPU) scripts used for ORB-v3 and MatterSim single points |
-| `paper/` | manuscript sources, PDFs, figures, figure and PDF build scripts |
-
-## Reproducing
-
-See [`REPRODUCE.md`](REPRODUCE.md) for the commands behind each result. In short:
-
-```bash
-uv venv .venv --python 3.11
-uv pip install --python .venv/bin/python -r requirements.txt
-export PYTHONPATH=. PBU_LATENT_DIR=latent_kaggle
-python -m pytest tests
-```
-
-Everything runs on CPU, except the ORB-v3 and MatterSim single points, which used free Kaggle T4 GPUs.
-
-**Data not included** (public; place it as shown before rerunning from raw data):
-- **Alexandria high-pressure benchmark** (Loew et al., CC-BY-4.0), from https://alexandria.icams.rub.de/datasets.html. The files `pbe/benchmarks/pressure/P000…P150.json.bz2` go to `data/raw/alex_pressure/`; `pbu/data.py` reads them.
-- **WBM-MatPES high-pressure test sets** (same site). The files `matpes_P*_test_00000.json.bz2` go to `data/raw/wbm_matpes/`; `pbu/wbm_external.py` reads them.
-- **MPtrj and OMat24 reference frames, and the latent reference embeddings** (`results/latent*/`, about 290 MB per model). These are needed only to recompute uncertainty scores and are too large for GitHub; they will be archived separately.
-
-The per-structure model predictions and scores the paper's analyses use are in `results/stage2/`, `research/results/` and `research/archive/`.
-
-## Pre-registration and provenance
-
-The frozen protocols were fixed as git tags in the original working repository. This public repository has a fresh history. See [`PROVENANCE.md`](PROVENANCE.md) for the original tag commits and times, and for how to verify them.
+[Version 9](paper/paper_v9.pdf) and its [supplement](paper/supplementary_v9.pdf) are kept for the record. Where the two differ, the current paper holds: version 9's claims about strain as the better warning, about lanthanide compounds and about catastrophic failures were restricted or withdrawn.
 
 ## License
 

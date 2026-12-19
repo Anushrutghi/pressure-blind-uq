@@ -1,4 +1,0 @@
-nonlinear mace A {'u_beyond_F1': (0.069, [0.058, 0.079], 0.008), 'F1_beyond_u': (0.17, [0.154, 0.188], 0.071), 'labels_beyond_F1+u': (0.041, [0.033, 0.049], 0.011)}
-nonlinear mace N {'u_beyond_F1': (0.045, [0.028, 0.06], 0.01), 'F1_beyond_u': (0.3, [0.266, 0.332], 0.11), 'labels_beyond_F1+u': (0.042, [0.03, 0.054], -0.003)}
-nonlinear mace L {'u_beyond_F1': (0.056, [0.043, 0.071], 0.004), 'F1_beyond_u': (0.102, [0.083, 0.121], 0.041), 'labels_beyond_F1+u': (0.043, [0.032, 0.055], 0.019)}
-written
