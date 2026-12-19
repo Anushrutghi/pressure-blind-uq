@@ -2,7 +2,7 @@
 title: "Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets"
 authors: "Anushrut Ghimire"
 affiliation: "Independent researcher"
-date: "December 2026 · Preprint, version 11 · Code: <a href='https://github.com/Anushrutghi/pressure-blind-uq'>github.com/Anushrutghi/pressure-blind-uq</a>"
+date: "Code: <a href='https://github.com/Anushrutghi/pressure-blind-uq'>github.com/Anushrutghi/pressure-blind-uq</a>"
 keywords: "universal machine-learned interatomic potentials · uncertainty quantification · high-pressure materials science · distribution shift · model disagreement · prospective validation"
 ---
 
@@ -490,7 +490,7 @@ The idea of comparing architectures is not ours. Liu *et al.* [18] proposed a he
 
 # 13. Reproducibility and data availability
 
-The Alexandria benchmark, WBM-MatPES, OpenCSP, MPtrj and OMat24 are public. Code, protocols, sample manifests, frozen guard files with their hashes, result files and per-structure errors and signals are at https://github.com/Anushrutghi/pressure-blind-uq, for this version (E013–E028) and for version 9. The script `research/ext/verify_v11.py` recomputes the main estimates from these files without running a model. The raw model outputs (about 610 MB) and the original repository history, which holds the protocol tags, **have not yet been deposited**. Every frozen analysis was run once. Its main estimates were recomputed by scripts that import no project code (Supplementary Information). E026, E027 and E028 were rerun from a fresh copy of the repository with the stored model outputs and gave identical result files. This was done on the same computer and with the same software environment. A complete rerun on another machine, including the model calculations, has not been done.
+The Alexandria benchmark, WBM-MatPES, OpenCSP, MPtrj and OMat24 are public. Code, protocols, sample manifests, frozen guard files with their hashes, result files and per-structure errors and signals are at https://github.com/Anushrutghi/pressure-blind-uq, for the experiments reported here and for the earlier stages of the project. The script `research/ext/verify_v11.py` recomputes the main estimates from these files without running a model. The raw model outputs (about 610 MB) and the original repository history, which holds the protocol tags, **have not yet been deposited**. Every frozen analysis was run once. Its main estimates were recomputed by scripts that import no project code (Supplementary Information). E026, E027 and E028 were rerun from a fresh copy of the repository with the stored model outputs and gave identical result files. This was done on the same computer and with the same software environment. A complete rerun on another machine, including the model calculations, has not been done.
 
 # 14. Conclusion
 

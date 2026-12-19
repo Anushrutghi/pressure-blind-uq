@@ -2,15 +2,15 @@
 title: "Supplementary Information: Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets"
 authors: "Anushrut Ghimire"
 affiliation: "Independent researcher"
-date: "December 2026 · accompanies version 11"
+date: ""
 keywords: "supplementary tables · protocols · negative results"
 ---
 
 ::: abstract
-Part A gives the full results and the protocols of the prospective experiments of version 11. Part B gives the full results of experiments E013–E018 and refers to version 10 of the preprint. Part C reproduces the Supplementary Information of version 9. Section numbers and cross-references inside Parts B and C refer to those versions. Claims there that differ from version 11 are superseded by it.
+Part A gives the full results and the protocols of the prospective experiments. Part B gives the full results of experiments E013–E018 and refers to an earlier draft of the paper. Part C reproduces the Supplementary Information of the first preprint. Section numbers and cross-references inside Parts B and C refer to those earlier texts. Where their claims differ from the present paper, the present paper holds.
 :::
 
-# Part A. Prospective experiments of version 11
+# Part A. Prospective experiments
 
 ## A1. Warning rule on new systems (E019)
 
@@ -433,7 +433,7 @@ Errors of matched pairs agree weakly in rank (0.24), and model strain agrees wel
 | K4 | 0.3545 | 0.3545 | yes |
 
 
-## A10. Protocols of version 11
+## A10. Protocols
 
 ### Protocol E019/E020: prospective test of the "missing element, then ensemble" rule
 
