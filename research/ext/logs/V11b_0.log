@@ -1,0 +1,43 @@
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+CHGNet v0.3.0 initialized with 412,525 parameters
+chgnet e25 2750 / 3500 62s failed 0
+chgnet e25 3250 / 3500 120s failed 0
+DONE chgnet e25 0
+CHGNet v0.3.0 initialized with 412,525 parameters
+chgnet e24 250 / 6500 36s failed 0
+chgnet e24 750 / 6500 197s failed 0
+chgnet e24 1250 / 6500 321s failed 0
+chgnet e24 1750 / 6500 358s failed 0
+chgnet e24 2250 / 6500 393s failed 0
+chgnet e24 2750 / 6500 430s failed 0
+chgnet e24 3250 / 6500 468s failed 0
+chgnet e24 3750 / 6500 502s failed 0
+chgnet e24 4250 / 6500 538s failed 0
+chgnet e24 4750 / 6500 574s failed 0
+chgnet e24 5250 / 6500 611s failed 0
+chgnet e24 5750 / 6500 644s failed 0
+chgnet e24 6250 / 6500 679s failed 0
+DONE chgnet e24 0
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+CHGNet v0.3.0 initialized with 412,525 parameters
+chgnet ocsp2 250 / 5000 259s failed 0
+chgnet ocsp2 750 / 5000 334s failed 0
+chgnet ocsp2 1250 / 5000 392s failed 1
+chgnet ocsp2 1750 / 5000 454s failed 0
+chgnet ocsp2 2250 / 5000 521s failed 0
+chgnet ocsp2 2750 / 5000 584s failed 0
+chgnet ocsp2 3250 / 5000 642s failed 0
+chgnet ocsp2 3750 / 5000 832s failed 0
+chgnet ocsp2 4250 / 5000 976s failed 0
+chgnet ocsp2 4750 / 5000 1028s failed 0
+DONE chgnet ocsp2 0

@@ -1,39 +1,51 @@
 # When do uncertainty warnings for universal interatomic potentials hold under compression?
 
-> Anushrut Ghimire. *Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets.* Preprint, December 2026.
+Code, frozen protocols and results of the experiments, by Anushrut Ghimire.
 
-**[Read the paper (PDF)](paper/v11/MANUSCRIPT_V11.pdf)** · [Supplement (PDF)](paper/v11/SUPPLEMENTARY_V11.pdf) · [All figures](figures/)
-
-## Main findings
-
-Intervals and caveats are in the paper.
+## Main results
 
 - **Disagreement between two architectures** (MACE-MP-0 and CHGNet) finds 52% of severe errors when 10% of structures go to DFT, on OpenCSP and on OMat24. A three-member MACE ensemble finds 24% and 41%. The predictions were fixed before CHGNet was run on these samples.
 - **An acceptance rule** accepted 61% of 3,000 new OpenCSP structures, with 4.8% errors above 0.5 eV/atom against 25% in the whole sample. Its first version had failed its own criterion. It needs about 1,000 local labels and was not validated for other generators.
-- **Rankings of warning signals do not transfer.** Four of seven statements from the first benchmark were contradicted on external data.
+- **Rankings of warning signals do not transfer.** Four of seven statements from the first benchmark (Alexandria) were contradicted on external data. Where the earlier experiments (E001–E011) and the external tests (E013–E028) differ, the external tests hold.
 
-## Figures
+![Share of severe errors found against share of structures sent to DFT](figures/severe_errors_found.png)
 
-![Share of severe errors found against share of structures sent to DFT](figures/figure_2_severe_errors_found.png)
+Share of severe errors found against the share of structures sent to DFT, on the two external datasets.
 
-**Figure 2.** Share of severe errors found against the share of structures sent to DFT, on the two prospective datasets.
+![Share of large errors by pressure](figures/accepted_errors_by_pressure.png)
 
-![Share of large errors by pressure](figures/figure_3_accepted_errors_by_pressure.png)
+Share of large errors by pressure among all structures (E028) and among those accepted by the cross-model guard, with the original procedure (E025 sample) and the corrected one (E028 sample).
 
-**Figure 3.** Share of large errors by pressure among all structures (E028) and among those accepted by the cross-model guard, with the original procedure (E025 sample) and the corrected one (E028 sample).
+More graphs are in [`figures/`](figures/).
 
-![Coverage of nominal 90% intervals](figures/figure_1_calibration.png)
+## Check the main numbers in one minute
 
-**Figure 1.** Coverage of nominal 90% intervals over all structures and in the worst subgroup, within a dataset and after transfer (exploratory).
+```bash
+pip install numpy pandas scipy pyarrow
+PYTHONPATH=. python research/ext/verify_v11.py
+```
 
-## Code and data
+This recomputes 11 main estimates from the per-structure result files. It does not run a model.
 
-This page holds only the papers and figures. The code, frozen protocols and result files named in the paper, including `research/ext/verify_v11.py`, are in the [full research record](https://github.com/Anushrutghi/pressure-blind-uq/tree/78309fac5ec6924c7ebe84351e06a389f27c4000).
+## Contents
 
-## Earlier version
+| Path | Contents |
+|---|---|
+| `pbu/`, `tests/`, `configs/` | analysis package, unit tests, frozen configuration and splits |
+| `notebooks/` | Kaggle GPU scripts for ORB-v3, MatterSim and MACE |
+| `results/`, `research/results/`, `research/archive/` | results of the first experiments (E001–E011) |
+| `research/ext/` | code for the external tests (E013–E028) |
+| `research/ext/results/` | their results, sample manifests and per-structure errors |
+| `research/ext/protocols/`, `research/protocols/`, `research/protocol/` | protocols frozen before the runs they describe |
+| `research/audit/`, `research/ext/audit/` | separate checks |
+| `definitions.md`, `registry/` | definitions of metrics and failures, run log |
 
-[Version 9](paper/paper_v9.pdf) and its [supplement](paper/supplementary_v9.pdf) are kept for the record. Where the two differ, the current paper holds: version 9's claims about strain as the better warning, about lanthanide compounds and about catastrophic failures were restricted or withdrawn.
+## Rerunning
+
+See [`REPRODUCE.md`](REPRODUCE.md) and the [guide to the external tests](research/ext/docs/REPRODUCIBILITY_GUIDE.md). [`PROVENANCE.md`](PROVENANCE.md) lists when each protocol was frozen.
+
+The datasets (Alexandria, WBM-MatPES, OpenCSP, MPtrj and OMat24) are public and not copied here. The raw model outputs (about 610 MB) are too large for GitHub.
 
 ## License
 
-Code: MIT (see `LICENSE`). Paper text and figures: © the author; please cite the preprint.
+Code: MIT (see `LICENSE`). Figures: © the author.

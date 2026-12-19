@@ -1,10 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this code or results, please cite the preprint."
-title: "Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets"
+message: "If you use this code or these results, please cite this repository."
+title: "Uncertainty warnings for universal interatomic potentials under compression: code and results"
 authors:
   - family-names: Ghimire
     given-names: Anushrut
     affiliation: "Independent researcher"
-version: "v11"
 date-released: 2026-12-19
 license: MIT

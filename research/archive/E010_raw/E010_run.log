@@ -1,0 +1,24 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using Materials Project MACE for MACECalculator with ~/.cache/mace/20231203mace128L1_epoch199model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+E010 scoring 19239 already done 0
+1000/19239 359s
+2000/19239 744s
+3000/19239 1110s
+4000/19239 1468s
+5000/19239 1855s
+6000/19239 2244s
+7000/19239 2631s
+8000/19239 3010s
+9000/19239 3429s
+10000/19239 3854s
+11000/19239 4248s
+12000/19239 4665s
+13000/19239 5139s
+14000/19239 5676s
+15000/19239 6203s
+16000/19239 6700s
+17000/19239 7143s
+18000/19239 7634s
+19000/19239 8147s
+done 19239 failed 0

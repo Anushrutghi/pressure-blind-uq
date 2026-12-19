@@ -1,0 +1,198 @@
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+CHGNet v0.3.0 initialized with 412,525 parameters
+chgnet ocsp 250 / 9500 43s failed 0
+chgnet ocsp 500 / 9500 91s failed 0
+chgnet ocsp 750 / 9500 139s failed 0
+chgnet ocsp 1000 / 9500 177s failed 0
+chgnet ocsp 1250 / 9500 222s failed 0
+chgnet ocsp 1500 / 9500 267s failed 0
+chgnet ocsp 1750 / 9500 311s failed 0
+chgnet ocsp 2000 / 9500 355s failed 0
+chgnet ocsp 2250 / 9500 394s failed 0
+chgnet ocsp 2500 / 9500 447s failed 0
+chgnet ocsp 2750 / 9500 520s failed 0
+chgnet ocsp 3000 / 9500 587s failed 0
+chgnet ocsp 3250 / 9500 660s failed 0
+chgnet ocsp 3500 / 9500 740s failed 0
+chgnet ocsp 3750 / 9500 816s failed 0
+chgnet ocsp 4000 / 9500 888s failed 0
+chgnet ocsp 4250 / 9500 951s failed 0
+chgnet ocsp 4500 / 9500 1017s failed 0
+chgnet ocsp 4750 / 9500 1081s failed 0
+chgnet ocsp 5000 / 9500 1155s failed 0
+chgnet ocsp 5250 / 9500 1225s failed 0
+chgnet ocsp 5500 / 9500 1305s failed 0
+chgnet ocsp 5750 / 9500 1382s failed 0
+chgnet ocsp 6000 / 9500 1465s failed 0
+chgnet ocsp 6250 / 9500 1544s failed 0
+chgnet ocsp 6500 / 9500 1613s failed 0
+chgnet ocsp 6750 / 9500 1671s failed 0
+chgnet ocsp 7000 / 9500 1792s failed 0
+chgnet ocsp 7250 / 9500 1863s failed 0
+chgnet ocsp 7500 / 9500 1949s failed 0
+chgnet ocsp 7750 / 9500 2029s failed 0
+chgnet ocsp 8000 / 9500 2114s failed 0
+chgnet ocsp 8250 / 9500 2181s failed 0
+chgnet ocsp 8500 / 9500 2235s failed 0
+chgnet ocsp 8750 / 9500 2297s failed 0
+chgnet ocsp 9000 / 9500 2360s failed 0
+chgnet ocsp 9250 / 9500 2421s failed 0
+chgnet ocsp 9500 / 9500 2485s failed 0
+DONE chgnet ocsp 0
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_small ocsp 250 / 9500 68s failed 0
+mace_small ocsp 500 / 9500 130s failed 0
+mace_small ocsp 750 / 9500 194s failed 0
+mace_small ocsp 1000 / 9500 252s failed 0
+mace_small ocsp 1250 / 9500 318s failed 0
+mace_small ocsp 1500 / 9500 379s failed 0
+mace_small ocsp 1750 / 9500 441s failed 0
+mace_small ocsp 2000 / 9500 503s failed 0
+mace_small ocsp 2250 / 9500 561s failed 0
+mace_small ocsp 2500 / 9500 624s failed 0
+mace_small ocsp 2750 / 9500 700s failed 0
+mace_small ocsp 3000 / 9500 767s failed 0
+mace_small ocsp 3250 / 9500 836s failed 0
+mace_small ocsp 3500 / 9500 918s failed 0
+mace_small ocsp 3750 / 9500 988s failed 0
+mace_small ocsp 4000 / 9500 1057s failed 0
+mace_small ocsp 4250 / 9500 1121s failed 0
+mace_small ocsp 4500 / 9500 1190s failed 0
+mace_small ocsp 4750 / 9500 1267s failed 0
+mace_small ocsp 5000 / 9500 1341s failed 0
+mace_small ocsp 5250 / 9500 1412s failed 0
+mace_small ocsp 5500 / 9500 1484s failed 0
+mace_small ocsp 5750 / 9500 1550s failed 0
+mace_small ocsp 6000 / 9500 1623s failed 0
+mace_small ocsp 6250 / 9500 1690s failed 0
+mace_small ocsp 6500 / 9500 1755s failed 0
+mace_small ocsp 6750 / 9500 1816s failed 0
+mace_small ocsp 7000 / 9500 1914s failed 0
+mace_small ocsp 7250 / 9500 1977s failed 0
+mace_small ocsp 7500 / 9500 2044s failed 0
+mace_small ocsp 7750 / 9500 2111s failed 0
+mace_small ocsp 8000 / 9500 2181s failed 0
+mace_small ocsp 8250 / 9500 2245s failed 0
+mace_small ocsp 8500 / 9500 2304s failed 0
+mace_small ocsp 8750 / 9500 2367s failed 0
+mace_small ocsp 9000 / 9500 2432s failed 0
+mace_small ocsp 9250 / 9500 2499s failed 0
+mace_small ocsp 9500 / 9500 2566s failed 0
+DONE mace_small ocsp 0
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+iso mace_medium ocsp_iso 200 / 7000 110s
+iso mace_medium ocsp_iso 400 / 7000 235s
+iso mace_medium ocsp_iso 600 / 7000 345s
+iso mace_medium ocsp_iso 800 / 7000 440s
+iso mace_medium ocsp_iso 1000 / 7000 554s
+iso mace_medium ocsp_iso 1200 / 7000 665s
+iso mace_medium ocsp_iso 1400 / 7000 785s
+iso mace_medium ocsp_iso 1600 / 7000 904s
+iso mace_medium ocsp_iso 1800 / 7000 1019s
+iso mace_medium ocsp_iso 2000 / 7000 1116s
+iso mace_medium ocsp_iso 2200 / 7000 1229s
+iso mace_medium ocsp_iso 2400 / 7000 1429s
+iso mace_medium ocsp_iso 2600 / 7000 1510s
+iso mace_medium ocsp_iso 2800 / 7000 1633s
+iso mace_medium ocsp_iso 3000 / 7000 1755s
+iso mace_medium ocsp_iso 3200 / 7000 1872s
+iso mace_medium ocsp_iso 3400 / 7000 1994s
+iso mace_medium ocsp_iso 3600 / 7000 2116s
+iso mace_medium ocsp_iso 3800 / 7000 2195s
+iso mace_medium ocsp_iso 4000 / 7000 2317s
+iso mace_medium ocsp_iso 4200 / 7000 2422s
+iso mace_medium ocsp_iso 4400 / 7000 2545s
+iso mace_medium ocsp_iso 4600 / 7000 2637s
+iso mace_medium ocsp_iso 4800 / 7000 2748s
+iso mace_medium ocsp_iso 5000 / 7000 2873s
+iso mace_medium ocsp_iso 5200 / 7000 2985s
+iso mace_medium ocsp_iso 5400 / 7000 3081s
+iso mace_medium ocsp_iso 5600 / 7000 3200s
+iso mace_medium ocsp_iso 5800 / 7000 3307s
+iso mace_medium ocsp_iso 6000 / 7000 3451s
+iso mace_medium ocsp_iso 6200 / 7000 3567s
+iso mace_medium ocsp_iso 6400 / 7000 3690s
+iso mace_medium ocsp_iso 6600 / 7000 3787s
+iso mace_medium ocsp_iso 6800 / 7000 3905s
+iso mace_medium ocsp_iso 7000 / 7000 4016s
+DONE iso mace_medium ocsp_iso
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_large ocsp 500 / 9500 107s failed 0
+mace_large ocsp 1000 / 9500 199s failed 0
+mace_large ocsp 1500 / 9500 294s failed 0
+mace_large ocsp 2000 / 9500 396s failed 0
+mace_large ocsp 2500 / 9500 493s failed 0
+mace_large ocsp 3000 / 9500 596s failed 0
+mace_large ocsp 3500 / 9500 712s failed 0
+mace_large ocsp 4000 / 9500 825s failed 0
+mace_large ocsp 4500 / 9500 932s failed 0
+mace_large ocsp 5000 / 9500 1061s failed 0
+mace_large ocsp 5500 / 9500 1185s failed 0
+mace_large ocsp 6000 / 9500 1323s failed 0
+mace_large ocsp 6500 / 9500 1452s failed 0
+mace_large ocsp 7000 / 9500 1630s failed 0
+mace_large ocsp 7500 / 9500 1744s failed 0
+mace_large ocsp 8000 / 9500 1864s failed 0
+mace_large ocsp 8500 / 9500 1989s failed 0
+mace_large ocsp 9000 / 9500 2101s failed 0
+mace_large ocsp 9500 / 9500 2211s failed 0
+DONE mace_large ocsp 1
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+iso mace_medium alex_e018 200 / 9579 61s
+iso mace_medium alex_e018 400 / 9579 105s
+iso mace_medium alex_e018 600 / 9579 154s
+iso mace_medium alex_e018 800 / 9579 210s
+iso mace_medium alex_e018 1000 / 9579 258s
+iso mace_medium alex_e018 1200 / 9579 311s
+iso mace_medium alex_e018 1400 / 9579 358s
+iso mace_medium alex_e018 1600 / 9579 420s
+iso mace_medium alex_e018 1800 / 9579 482s
+iso mace_medium alex_e018 2000 / 9579 536s
+iso mace_medium alex_e018 2200 / 9579 586s
+iso mace_medium alex_e018 2400 / 9579 635s
+iso mace_medium alex_e018 2600 / 9579 702s
+iso mace_medium alex_e018 2800 / 9579 767s
+iso mace_medium alex_e018 3000 / 9579 837s
+iso mace_medium alex_e018 3200 / 9579 905s
+iso mace_medium alex_e018 3400 / 9579 979s
+iso mace_medium alex_e018 3600 / 9579 1045s
+iso mace_medium alex_e018 3800 / 9579 1119s
+iso mace_medium alex_e018 4000 / 9579 1204s
+iso mace_medium alex_e018 4200 / 9579 1276s
+iso mace_medium alex_e018 4400 / 9579 1353s
+iso mace_medium alex_e018 4600 / 9579 1419s
+iso mace_medium alex_e018 4800 / 9579 1503s
+iso mace_medium alex_e018 5000 / 9579 1581s
+iso mace_medium alex_e018 5200 / 9579 1654s
+iso mace_medium alex_e018 5400 / 9579 1719s
+iso mace_medium alex_e018 5600 / 9579 1778s
+iso mace_medium alex_e018 5800 / 9579 1859s
+iso mace_medium alex_e018 6000 / 9579 1945s
+iso mace_medium alex_e018 6200 / 9579 2025s
+iso mace_medium alex_e018 6400 / 9579 2103s
+iso mace_medium alex_e018 6600 / 9579 2183s
+iso mace_medium alex_e018 6800 / 9579 2250s
+iso mace_medium alex_e018 7000 / 9579 2344s
+iso mace_medium alex_e018 7200 / 9579 2443s
+iso mace_medium alex_e018 7400 / 9579 2534s
+iso mace_medium alex_e018 7600 / 9579 2626s
+iso mace_medium alex_e018 7800 / 9579 2710s
+iso mace_medium alex_e018 8000 / 9579 2813s
+iso mace_medium alex_e018 8200 / 9579 2908s
+iso mace_medium alex_e018 8400 / 9579 2998s
+iso mace_medium alex_e018 8600 / 9579 3077s
+iso mace_medium alex_e018 8800 / 9579 3151s
+iso mace_medium alex_e018 9000 / 9579 3249s
+iso mace_medium alex_e018 9200 / 9579 3354s
+iso mace_medium alex_e018 9400 / 9579 3452s
+iso mace_medium alex_e018 9600 / 9579 3525s
+DONE iso mace_medium alex_e018

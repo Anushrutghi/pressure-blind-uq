@@ -1,0 +1,37 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_medium mptrj_enrich 250 / 1934 117s failed 0
+mace_medium mptrj_enrich 500 / 1934 249s failed 0
+mace_medium mptrj_enrich 750 / 1934 373s failed 0
+mace_medium mptrj_enrich 1000 / 1934 512s failed 0
+mace_medium mptrj_enrich 1250 / 1934 641s failed 0
+mace_medium mptrj_enrich 1500 / 1934 772s failed 0
+mace_medium mptrj_enrich 1750 / 1934 889s failed 0
+mace_medium mptrj_enrich 2000 / 1934 985s failed 0
+DONE mace_medium mptrj_enrich 0
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_medium ocsp2 250 / 5000 159s failed 0
+mace_medium ocsp2 750 / 5000 316s failed 0
+mace_medium ocsp2 1250 / 5000 466s failed 0
+mace_medium ocsp2 1750 / 5000 621s failed 0
+mace_medium ocsp2 2250 / 5000 776s failed 0
+mace_medium ocsp2 2750 / 5000 931s failed 0
+mace_medium ocsp2 3250 / 5000 1090s failed 0
+mace_medium ocsp2 3750 / 5000 1244s failed 0
+mace_medium ocsp2 4250 / 5000 1400s failed 0
+mace_medium ocsp2 4750 / 5000 1550s failed 0
+DONE mace_medium ocsp2 0
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_large ocsp2 250 / 5000 107s failed 0
+mace_large ocsp2 750 / 5000 212s failed 0
+mace_large ocsp2 1250 / 5000 313s failed 0
+mace_large ocsp2 1750 / 5000 418s failed 0
+mace_large ocsp2 2250 / 5000 522s failed 0
+mace_large ocsp2 2750 / 5000 625s failed 0
+mace_large ocsp2 3250 / 5000 732s failed 0
+mace_large ocsp2 3750 / 5000 837s failed 0
+mace_large ocsp2 4250 / 5000 935s failed 0
+mace_large ocsp2 4750 / 5000 1030s failed 0
+DONE mace_large ocsp2 0

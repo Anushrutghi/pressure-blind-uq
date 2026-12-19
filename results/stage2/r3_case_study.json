@@ -1,0 +1,194 @@
+{
+  "analysis_label": "descriptive (E3 option a)",
+  "note": "Polymorph pairs = same reduced formula, same pressure, both relaxed by DFT at that pressure. H/atom = E/atom + P\u00b7V/atom. Pairs with |\u0394H_DFT| \u2264 25 meV/atom dropped (fixed margin in place of a DFT-convergence audit). Calibration+validation+test pooled (MatterSim: calibration+test), so not a held-out test; S3 E3 gate (\u2265100 groups, \u2265300 pairs) assessed in text.",
+  "mace_mp_0_medium": {
+    "n_pairs_total": 1442,
+    "n_pairs_after_margin": 789,
+    "n_formulas": 147,
+    "splits": [
+      "calibration",
+      "validation",
+      "test"
+    ],
+    "by_pressure": {
+      "0.0": {
+        "n": 29,
+        "wrong_rate": 0.20689655172413793,
+        "median_abs_dH_err_meV": 12.610566677821566,
+        "auroc_delta": 0.5507246376811594,
+        "auroc_u": 0.6884057971014492
+      },
+      "25.0": {
+        "n": 97,
+        "wrong_rate": 0.23711340206185566,
+        "median_abs_dH_err_meV": 32.85841719806637,
+        "auroc_delta": 0.37544065804935367,
+        "auroc_u": 0.5799059929494712
+      },
+      "50.0": {
+        "n": 116,
+        "wrong_rate": 0.27586206896551724,
+        "median_abs_dH_err_meV": 49.99298552790865,
+        "auroc_delta": 0.41592261904761907,
+        "auroc_u": 0.6354166666666667
+      },
+      "75.0": {
+        "n": 129,
+        "wrong_rate": 0.32558139534883723,
+        "median_abs_dH_err_meV": 74.66154049769388,
+        "auroc_delta": 0.5422824302134647,
+        "auroc_u": 0.6345101258894362
+      },
+      "100.0": {
+        "n": 132,
+        "wrong_rate": 0.3409090909090909,
+        "median_abs_dH_err_meV": 136.67930236121194,
+        "auroc_delta": 0.5189016602809706,
+        "auroc_u": 0.5911877394636015
+      },
+      "125.0": {
+        "n": 140,
+        "wrong_rate": 0.4,
+        "median_abs_dH_err_meV": 205.24711535688957,
+        "auroc_delta": 0.5247661564625851,
+        "auroc_u": 0.6328656462585033
+      },
+      "150.0": {
+        "n": 146,
+        "wrong_rate": 0.363013698630137,
+        "median_abs_dH_err_meV": 268.59079322219156,
+        "auroc_delta": 0.4956380604585108,
+        "auroc_u": 0.6295394603367822
+      }
+    },
+    "pooled": {
+      "wrong_rate": 0.3257287705956908,
+      "auroc_delta": 0.5276761943769931,
+      "auroc_u": 0.6350750416898275
+    }
+  },
+  "orb_v3_conservative_inf_omat": {
+    "n_pairs_total": 1442,
+    "n_pairs_after_margin": 789,
+    "n_formulas": 147,
+    "splits": [
+      "calibration",
+      "validation",
+      "test"
+    ],
+    "by_pressure": {
+      "0.0": {
+        "n": 29,
+        "wrong_rate": 0.034482758620689655,
+        "median_abs_dH_err_meV": 6.6436585864257935,
+        "auroc_delta": 0.48214285714285715,
+        "auroc_u": 0.8928571428571428
+      },
+      "25.0": {
+        "n": 97,
+        "wrong_rate": 0.09278350515463918,
+        "median_abs_dH_err_meV": 17.057072920493965,
+        "auroc_delta": 0.5934343434343434,
+        "auroc_u": 0.509469696969697
+      },
+      "50.0": {
+        "n": 116,
+        "wrong_rate": 0.06896551724137931,
+        "median_abs_dH_err_meV": 20.307967899395596,
+        "auroc_delta": 0.6215277777777778,
+        "auroc_u": 0.611111111111111
+      },
+      "75.0": {
+        "n": 129,
+        "wrong_rate": 0.06201550387596899,
+        "median_abs_dH_err_meV": 25.28915664519124,
+        "auroc_delta": 0.49328512396694213,
+        "auroc_u": 0.5878099173553718
+      },
+      "100.0": {
+        "n": 132,
+        "wrong_rate": 0.06818181818181818,
+        "median_abs_dH_err_meV": 32.46179146103575,
+        "auroc_delta": 0.4823848238482385,
+        "auroc_u": 0.6196928635953026
+      },
+      "125.0": {
+        "n": 140,
+        "wrong_rate": 0.1,
+        "median_abs_dH_err_meV": 37.327204418672544,
+        "auroc_delta": 0.5189909297052155,
+        "auroc_u": 0.7956349206349206
+      },
+      "150.0": {
+        "n": 146,
+        "wrong_rate": 0.1232876712328767,
+        "median_abs_dH_err_meV": 44.332663014569285,
+        "auroc_delta": 0.5230034722222222,
+        "auroc_u": 0.695529513888889
+      }
+    },
+    "pooled": {
+      "wrong_rate": 0.08491761723700887,
+      "auroc_delta": 0.5510604870384916,
+      "auroc_u": 0.6560652416587424
+    }
+  },
+  "mattersim_v1_5m": {
+    "n_pairs_total": 1106,
+    "n_pairs_after_margin": 596,
+    "n_formulas": 110,
+    "splits": [
+      "calibration",
+      "test"
+    ],
+    "by_pressure": {
+      "0.0": {
+        "n": 23,
+        "wrong_rate": 0.08695652173913043,
+        "median_abs_dH_err_meV": 18.302170511474536,
+        "auroc_delta": 0.6190476190476191
+      },
+      "25.0": {
+        "n": 68,
+        "wrong_rate": 0.10294117647058823,
+        "median_abs_dH_err_meV": 25.10446506589803,
+        "auroc_delta": 0.5117096018735363
+      },
+      "50.0": {
+        "n": 87,
+        "wrong_rate": 0.09195402298850575,
+        "median_abs_dH_err_meV": 25.727794302698115,
+        "auroc_delta": 0.5237341772151898
+      },
+      "75.0": {
+        "n": 97,
+        "wrong_rate": 0.061855670103092786,
+        "median_abs_dH_err_meV": 33.80653582036075,
+        "auroc_delta": 0.3351648351648352
+      },
+      "100.0": {
+        "n": 99,
+        "wrong_rate": 0.0707070707070707,
+        "median_abs_dH_err_meV": 39.061162998637045,
+        "auroc_delta": 0.2717391304347826
+      },
+      "125.0": {
+        "n": 108,
+        "wrong_rate": 0.06481481481481481,
+        "median_abs_dH_err_meV": 44.0960706523524,
+        "auroc_delta": 0.20155586987270152
+      },
+      "150.0": {
+        "n": 114,
+        "wrong_rate": 0.10526315789473684,
+        "median_abs_dH_err_meV": 41.26641200624404,
+        "auroc_delta": 0.4452614379084967
+      }
+    },
+    "pooled": {
+      "wrong_rate": 0.08221476510067115,
+      "auroc_delta": 0.39419094877439087,
+      "auroc_u": null
+    }
+  }
+}

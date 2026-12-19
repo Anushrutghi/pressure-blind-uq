@@ -1,0 +1,10 @@
+{
+ "n": 10000,
+ "note": "models *_1 rank severe errors; models *_0.5 rank large errors and drive the accept tier",
+ "sha256": {
+  "research/ext/results/guard_simple_1.joblib": "f4502c56658bc14855cee11ec4fdaf0a6f24211966245af8005426692087e934",
+  "research/ext/results/guard_simple_0.5.joblib": "c564c3ad7eb3d3d255f35106e288239a6d1fc2292a8faff040f575ff15960719",
+  "research/ext/results/guard_learned_1.joblib": "a329fd257ee970f1f5702f3f3a1a86a54a3b6ca5d019e24d444883a2c1a31729",
+  "research/ext/results/guard_learned_0.5.joblib": "b4fb8b00030893531f10fdda233e31742f66b9245c030cf407f38ded994a0ec0"
+ }
+}

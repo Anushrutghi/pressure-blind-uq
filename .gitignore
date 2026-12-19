@@ -8,4 +8,3 @@ results/latent*/
 results/singlepoints/
 kaggle_outputs/
 *.npz
-paper/*.html

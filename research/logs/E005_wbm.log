@@ -1,0 +1,23 @@
+WBM entries by split: {'calibration': 19239, 'test': 18980, 'validation': 9573} → scoring 18980
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using Materials Project MACE for MACECalculator with ~/.cache/mace/20231203mace128L1_epoch199model
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+1000/18980 351s
+2000/18980 714s
+3000/18980 1073s
+4000/18980 1425s
+5000/18980 1892s
+6000/18980 2342s
+7000/18980 2936s
+8000/18980 3405s
+9000/18980 3865s
+10000/18980 4280s
+11000/18980 4667s
+12000/18980 5093s
+13000/18980 5538s
+14000/18980 5967s
+15000/18980 6388s
+16000/18980 6805s
+17000/18980 7225s
+18000/18980 7659s
+done 18980 failed 0

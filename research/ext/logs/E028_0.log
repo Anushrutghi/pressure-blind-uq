@@ -1,0 +1,49 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_medium e28 250 / 4000 182s failed 0
+mace_medium e28 750 / 4000 350s failed 0
+mace_medium e28 1250 / 4000 519s failed 0
+mace_medium e28 1750 / 4000 672s failed 0
+mace_medium e28 2250 / 4000 823s failed 0
+mace_medium e28 2750 / 4000 973s failed 0
+mace_medium e28 3250 / 4000 1124s failed 0
+mace_medium e28 3750 / 4000 1281s failed 0
+DONE mace_medium e28 0
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_small e28 250 / 4000 38s failed 0
+mace_small e28 750 / 4000 72s failed 0
+mace_small e28 1250 / 4000 107s failed 0
+mace_small e28 1750 / 4000 142s failed 0
+mace_small e28 2250 / 4000 176s failed 0
+mace_small e28 2750 / 4000 209s failed 0
+mace_small e28 3250 / 4000 243s failed 0
+mace_small e28 3750 / 4000 276s failed 0
+DONE mace_small e28 0
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
+mace_large e28 250 / 4000 106s failed 0
+mace_large e28 750 / 4000 213s failed 0
+mace_large e28 1250 / 4000 324s failed 0
+mace_large e28 1750 / 4000 428s failed 0
+mace_large e28 2250 / 4000 531s failed 0
+mace_large e28 2750 / 4000 635s failed 0
+mace_large e28 3250 / 4000 738s failed 0
+mace_large e28 3750 / 4000 845s failed 0
+DONE mace_large e28 0
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/local/Cellar/python@3.11/3.11.15_4/Frameworks/Python.framework/Versions/3.11/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+CHGNet v0.3.0 initialized with 412,525 parameters
+chgnet e28 250 / 4000 55s failed 0
+chgnet e28 750 / 4000 113s failed 0
+chgnet e28 1250 / 4000 174s failed 0
+chgnet e28 1750 / 4000 233s failed 0
+chgnet e28 2250 / 4000 291s failed 0
+chgnet e28 2750 / 4000 346s failed 0
+chgnet e28 3250 / 4000 402s failed 0
+chgnet e28 3750 / 4000 457s failed 0
+DONE chgnet e28 0
