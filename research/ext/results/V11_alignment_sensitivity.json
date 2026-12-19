@@ -1,0 +1,47 @@
+{
+ "E027_E025|e": {
+  "B_het": 0.577,
+  "B_ens": 0.254,
+  "rec_het": 0.516,
+  "rec_ens": 0.238
+ },
+ "E027_E025|e_ols": {
+  "B_het": 0.564,
+  "B_ens": 0.252,
+  "rec_het": 0.522,
+  "rec_ens": 0.243
+ },
+ "E027_E024|e": {
+  "B_het": 0.37,
+  "B_ens": 0.332,
+  "rec_het": 0.523,
+  "rec_ens": 0.406
+ },
+ "E027_E024|e_ols": {
+  "B_het": 0.354,
+  "B_ens": 0.323,
+  "rec_het": 0.523,
+  "rec_ens": 0.391
+ },
+ "E028|e": {
+  "B_het": 0.572,
+  "B_ens": 0.218,
+  "rec_het": 0.539,
+  "rec_ens": 0.261,
+  "accepted_rate": 0.048
+ },
+ "E028|e_ols": {
+  "B_het": 0.557,
+  "B_ens": 0.212,
+  "rec_het": 0.553,
+  "rec_ens": 0.272,
+  "accepted_rate": 0.053
+ },
+ "E028|e_lad": {
+  "B_het": 0.568,
+  "B_ens": 0.211,
+  "rec_het": 0.532,
+  "rec_ens": 0.257,
+  "accepted_rate": 0.047
+ }
+}

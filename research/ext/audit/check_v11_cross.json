@@ -1,0 +1,47 @@
+{
+ "H1": {
+  "frozen": 0.3211059651404341,
+  "independent": 0.3211107783957483,
+  "agree": true
+ },
+ "H2": {
+  "frozen": 0.3227513444330981,
+  "independent": 0.3227126989263335,
+  "agree": true
+ },
+ "H4": {
+  "frozen": 0.2776203966005666,
+  "independent": 0.2776203966005666,
+  "agree": true
+ },
+ "H6": {
+  "frozen": 0.14447592067988663,
+  "independent": 0.14447592067988663,
+  "agree": true
+ },
+ "H8": {
+  "frozen": 0.08256029684601113,
+  "independent": 0.08048666354702855,
+  "agree": true
+ },
+ "H3": {
+  "frozen": 0.03765986249877601,
+  "independent": 0.03761019202918503,
+  "agree": true
+ },
+ "H5": {
+  "frozen": 0.11675126903553301,
+  "independent": 0.11675126903553301,
+  "agree": true
+ },
+ "H7": {
+  "frozen": 0.10152284263959394,
+  "independent": 0.10152284263959394,
+  "agree": true
+ },
+ "H9": {
+  "frozen": 0.02346938775510204,
+  "independent": 0.02346938775510204,
+  "agree": true
+ }
+}

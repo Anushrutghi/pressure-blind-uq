@@ -1,0 +1,53 @@
+{
+ "n": 5000,
+ "eligible_systems": 98770,
+ "under_covered": [
+  "He",
+  "Ne",
+  "Ar",
+  "Kr",
+  "Po",
+  "At",
+  "Rn",
+  "Fr",
+  "Ra",
+  "Pa",
+  "Am",
+  "Cm",
+  "Bk",
+  "Cf",
+  "Es",
+  "Fm",
+  "Md",
+  "No",
+  "Lr",
+  "Rf",
+  "Db",
+  "Sg",
+  "Bh",
+  "Hs",
+  "Mt",
+  "Ds",
+  "Rg",
+  "Cn",
+  "Nh",
+  "Fl",
+  "Mc",
+  "Lv",
+  "Ts",
+  "Og"
+ ],
+ "flagged_share": {
+  "False": 0.2676,
+  "True": 0.0012
+ },
+ "lanthanide_share": 0.2764,
+ "enrich_frames": 1934,
+ "enrich_atoms": {
+  "He": 394,
+  "Ne": 7,
+  "Ar": 19,
+  "Kr": 1118,
+  "Pa": 3024
+ }
+}

@@ -44,3 +44,6 @@ Hardware used: Intel Mac (CPU only, 8 GB RAM) and free Kaggle T4 GPUs (ORB-v3, M
 | Tests | `python -m pytest tests` | — |
 
 Every run appends a line to `registry/runs.jsonl` (code version, checkpoint, split hash, hardware). The experiment registry is `research/EXPERIMENT_REGISTRY.csv`.
+
+## Version 11
+Quick check without model runs: `PYTHONPATH=. python research/ext/verify_v11.py`. Full order of commands: `research/ext/docs/REPRODUCIBILITY_GUIDE.md` (E013–E018), then `run_e019.sh`, `run_v11.sh`, `run_v11b.sh` and `run_e028.sh`, each followed by its analysis script.

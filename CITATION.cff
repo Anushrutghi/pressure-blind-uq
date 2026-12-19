@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this code or results, please cite the preprint."
-title: "What Do the Uncertainty Estimates of Two Universal Interatomic Potentials Capture Under Compression? Composition, Strain and Catastrophic Failures"
+title: "Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets"
 authors:
   - family-names: Ghimire
     given-names: Anushrut
     affiliation: "Independent researcher"
-version: "v9"
-date-released: 2026-12-17
+version: "v11"
+date-released: 2026-12-19
 license: MIT

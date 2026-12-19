@@ -1,0 +1,30 @@
+CHGNet v0.3.0 initialized with 412,525 parameters
+chgnet mptrj_ref 250 / 5000 110s failed 0
+chgnet mptrj_ref 500 / 5000 229s failed 1
+chgnet mptrj_ref 750 / 5000 348s failed 0
+chgnet mptrj_ref 1000 / 5000 464s failed 0
+chgnet mptrj_ref 1250 / 5000 634s failed 1
+chgnet mptrj_ref 1500 / 5000 790s failed 0
+chgnet mptrj_ref 1750 / 5000 912s failed 0
+chgnet mptrj_ref 2000 / 5000 1032s failed 0
+chgnet mptrj_ref 2250 / 5000 1159s failed 0
+chgnet mptrj_ref 2500 / 5000 1285s failed 0
+chgnet mptrj_ref 2750 / 5000 1401s failed 0
+chgnet mptrj_ref 3000 / 5000 1515s failed 1
+chgnet mptrj_ref 3250 / 5000 1629s failed 0
+chgnet mptrj_ref 3500 / 5000 1738s failed 0
+chgnet mptrj_ref 3750 / 5000 1852s failed 0
+chgnet mptrj_ref 4000 / 5000 1948s failed 0
+chgnet mptrj_ref 4250 / 5000 2062s failed 0
+chgnet mptrj_ref 4500 / 5000 2179s failed 0
+chgnet mptrj_ref 4750 / 5000 2280s failed 0
+chgnet mptrj_ref 5000 / 5000 2388s failed 0
+DONE chgnet mptrj_ref 0
+CHGNet v0.3.0 initialized with 412,525 parameters
+Traceback (most recent call last):
+  File "<repo>/research/ext/score.py", line 58, in <module>
+    if __name__ == "__main__": main()
+                               ^^^^^^
+  File "<repo>/research/ext/score.py", line 36, in main
+    from sklearn.neighbors import NearestNeighbors
+ModuleNotFoundError: No module named 'sklearn'

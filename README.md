@@ -1,22 +1,48 @@
-# What do uMLIP uncertainty estimates capture under compression?
+# When do uncertainty warnings for universal interatomic potentials hold under compression?
 
 Code, frozen protocols and results for the preprint:
 
-> Anushrut Ghimire. *What Do the Uncertainty Estimates of Two Universal Interatomic Potentials Capture Under Compression? Composition, Strain and Catastrophic Failures.* Preprint, version 9 (December 2026).
+> Anushrut Ghimire. *Disagreement Between Architectures Warns of Failure in Universal Interatomic Potentials Under Compression: Prospective Tests on Two External Datasets.* Preprint, version 11 (December 2026).
 
-- Paper: [`paper/paper_v9.pdf`](paper/paper_v9.pdf)
-- Supplement: [`paper/supplementary_v9.pdf`](paper/supplementary_v9.pdf)
+- Paper: [`paper/v11/MANUSCRIPT_V11.pdf`](paper/v11/MANUSCRIPT_V11.pdf)
+- Supplement: [`paper/v11/SUPPLEMENTARY_V11.pdf`](paper/v11/SUPPLEMENTARY_V11.pdf)
 
-## What the study does
+## Main findings
 
-We evaluate the native uncertainty of **MACE-MP-0** (latent-distance score) and **ORB-v3** (confidence head) on 64,085 Alexandria PBE structures from 0 to 150 GPa. We compare these scores with two baselines that need no uncertainty method: compression strain, and a lookup by chemistry and pressure. Conclusions are re-tested against a second DFT reference (WBM-MatPES, 38,219 structures) and with strain taken from the model's own relaxations.
+Intervals and caveats are in the paper.
 
-Main findings (see the paper for intervals and caveats):
-- MACE-MP-0's uncertainty does not lose ranking ability from 25 to 150 GPa, but for non-lanthanide compounds it is weak throughout.
-- It largely encodes composition. Given strain, it adds only +0.02 to +0.07 Spearman.
-- It flags the catastrophic (>10 eV/atom) failures well.
-- ORB-v3's confidence head does not rank energy errors on its own.
-- Calibration must be fitted per pressure, and it does not transfer across DFT references.
+- **Disagreement between two architectures** (MACE-MP-0 and CHGNet) finds 52% of severe errors when 10% of structures go to DFT, on OpenCSP and on OMat24. A three-member MACE ensemble finds 24% and 41%. The predictions were fixed before CHGNet was run on these samples.
+- **An acceptance rule** accepted 61% of 3,000 new OpenCSP structures, with 4.8% errors above 0.5 eV/atom against 25% in the whole sample. Its first version had failed its own criterion. It needs about 1,000 local labels and was not validated for other generators.
+- **Rankings of warning signals do not transfer.** Four of seven statements from the first benchmark were contradicted on external data.
+
+Version 11 replaces version 9. Where they differ, version 11 holds: version 9's claims about strain as the better warning, about lanthanide compounds and about catastrophic failures were restricted or withdrawn (`research/ext/docs/RESEARCH_CHANGELOG.md`).
+
+## Check the main numbers in one minute
+
+```bash
+pip install numpy pandas scipy pyarrow
+PYTHONPATH=. python research/ext/verify_v11.py
+```
+
+This recomputes 11 main estimates from the per-structure result files. It runs no model and downloads nothing.
+
+## Version 11 files (`research/ext/`)
+
+| Path | Contents |
+|---|---|
+| `protocols/` | protocols and amendments, frozen before the runs they describe |
+| `*_sets.py`, `score.py`, `iso.py` | sampling and label-blind model runs |
+| `v11_analyse.py`, `v11_cross.py`, `e028_analyse.py` | frozen analyses (E021 and E024–E026; E027; E028) |
+| `results/` | result files, sample manifests, per-structure rows, frozen guard models |
+| `audit/` | checks that import no project code |
+| `docs/` | data and model provenance, changelog, experiment registry |
+| `manuscript/`, `figures/` | sources of the paper, supplement and figures |
+
+Rerunning from raw data also needs the public datasets, the model checkpoints and the raw model outputs (about 610 MB compressed). The raw outputs are too large for GitHub and will be archived separately. OpenCSP and OMat24 are distributed by their authors under CC BY 4.0; the manifests here list the sampled structures with their reference energies.
+
+# Earlier work: version 9
+
+- Paper: [`paper/paper_v9.pdf`](paper/paper_v9.pdf), supplement: [`paper/supplementary_v9.pdf`](paper/supplementary_v9.pdf)
 
 ## Repository layout
 
